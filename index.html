@@ -1,0 +1,3885 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="SIAP OLIMPIADE 2026 - Platform Persiapan Olimpiade SD, SMP, SMA Terlengkap di Indonesia. Materi OSN, Bank Soal, Simulasi CBT, Ranking Nasional." />
+<meta name="keywords" content="olimpiade, osn, osp, osk, ksn, olimpiade sains, olimpiade matematika, persiapan olimpiade, siap olimpiade 2026" />
+<meta name="author" content="SIAP OLIMPIADE" />
+<meta property="og:title" content="SIAP OLIMPIADE 2026" />
+<meta property="og:description" content="Platform Persiapan Olimpiade SD, SMP, SMA Terlengkap di Indonesia" />
+<meta property="og:type" content="website" />
+<title>SIAP OLIMPIADE 2026 - Platform Persiapan Olimpiade Terlengkap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+/* ============================================
+   DESIGN TOKENS & RESET
+   ============================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Light Mode */
+  --bg: #f7f8fb;
+  --bg-elevated: #ffffff;
+  --bg-soft: #eef1f7;
+  --bg-card: #ffffff;
+  --text: #0a1530;
+  --text-soft: #4a5570;
+  --text-muted: #8b95ad;
+  --border: #e2e7f0;
+  --border-strong: #cbd3e0;
+  --navy: #0a1f44;
+  --navy-2: #122a5c;
+  --blue: #0066ff;
+  --blue-bright: #2d7cff;
+  --blue-soft: rgba(0,102,255,0.08);
+  --gold: #f5b400;
+  --gold-soft: rgba(245,180,0,0.12);
+  --gold-deep: #c98f00;
+  --success: #00c896;
+  --danger: #ff3b5c;
+  --warning: #ff9500;
+  --purple: #7c5cff;
+  --cyan: #00d4ff;
+  --shadow-sm: 0 1px 3px rgba(10,31,68,0.06), 0 1px 2px rgba(10,31,68,0.04);
+  --shadow-md: 0 4px 16px rgba(10,31,68,0.08), 0 2px 6px rgba(10,31,68,0.05);
+  --shadow-lg: 0 12px 40px rgba(10,31,68,0.12), 0 4px 12px rgba(10,31,68,0.06);
+  --shadow-glow: 0 0 40px rgba(0,102,255,0.25);
+  --shadow-gold: 0 8px 30px rgba(245,180,0,0.25);
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --gradient-1: linear-gradient(135deg, #0a1f44 0%, #122a5c 50%, #0066ff 100%);
+  --gradient-gold: linear-gradient(135deg, #f5b400 0%, #ffd966 100%);
+  --gradient-blue: linear-gradient(135deg, #0066ff 0%, #2d7cff 100%);
+  --gradient-hero: radial-gradient(ellipse at top right, rgba(0,102,255,0.15), transparent 50%), radial-gradient(ellipse at bottom left, rgba(245,180,0,0.1), transparent 50%);
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #060a1a;
+  --bg-elevated: #0d1430;
+  --bg-soft: #111a3a;
+  --bg-card: #0f1838;
+  --text: #ffffff;
+  --text-soft: #b8c2dc;
+  --text-muted: #6b7693;
+  --border: #1f2a4d;
+  --border-strong: #2d3a63;
+  --navy: #060a1a;
+  --navy-2: #0d1430;
+  --blue: #2d7cff;
+  --blue-bright: #4d94ff;
+  --blue-soft: rgba(45,124,255,0.12);
+  --gold: #ffc933;
+  --gold-soft: rgba(255,201,51,0.12);
+  --gold-deep: #f5b400;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.5);
+  --shadow-glow: 0 0 40px rgba(45,124,255,0.3);
+  --shadow-gold: 0 8px 30px rgba(255,201,51,0.2);
+  --gradient-hero: radial-gradient(ellipse at top right, rgba(45,124,255,0.18), transparent 50%), radial-gradient(ellipse at bottom left, rgba(255,201,51,0.1), transparent 50%);
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  transition: background 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--bg-soft); }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--blue); }
+
+::selection { background: var(--blue); color: white; }
+
+/* ============================================
+   LAYOUT UTILITIES
+   ============================================ */
+.container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.container-wide { width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 24px; }
+
+.section { padding: 100px 0; position: relative; }
+.section-sm { padding: 60px 0; }
+.section-tight { padding: 40px 0; }
+
+.grid { display: grid; gap: 24px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-5 { grid-template-columns: repeat(5, 1fr); }
+.grid-auto { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+
+.flex { display: flex; }
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.flex-between { display: flex; align-items: center; justify-content: space-between; }
+.flex-col { display: flex; flex-direction: column; }
+.gap-4 { gap: 4px; } .gap-8 { gap: 8px; } .gap-12 { gap: 12px; } .gap-16 { gap: 16px; }
+.gap-20 { gap: 20px; } .gap-24 { gap: 24px; } .gap-32 { gap: 32px; }
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+
+.hide-mobile { display: block; }
+.show-mobile { display: none; }
+
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-5 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .grid-2, .grid-3, .grid-4, .grid-5 { grid-template-columns: 1fr; }
+  .hide-mobile { display: none; }
+  .show-mobile { display: block; }
+  .section { padding: 60px 0; }
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; color: var(--text); }
+h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 800; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+h4 { font-size: 1.25rem; }
+h5 { font-size: 1.1rem; }
+p { color: var(--text-soft); }
+a { color: inherit; text-decoration: none; transition: color 0.2s; }
+strong { color: var(--text); font-weight: 600; }
+
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.15em;
+  color: var(--blue-bright); padding: 6px 14px;
+  background: var(--blue-soft); border-radius: 100px;
+  border: 1px solid rgba(0,102,255,0.2);
+}
+.eyebrow.gold { color: var(--gold); background: var(--gold-soft); border-color: rgba(245,180,0,0.25); }
+.eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; animation: pulse 2s infinite; }
+
+.gradient-text {
+  background: var(--gradient-blue);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.gradient-text-gold {
+  background: var(--gradient-gold);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  font-family: var(--font-body); font-weight: 600; font-size: 0.95rem;
+  padding: 14px 24px; border-radius: 12px; border: none; cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative; overflow: hidden; white-space: nowrap;
+  text-decoration: none;
+}
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-primary { background: var(--gradient-blue); color: white; box-shadow: 0 4px 14px rgba(0,102,255,0.35); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,102,255,0.45); }
+.btn-gold { background: var(--gradient-gold); color: #0a1530; box-shadow: var(--shadow-gold); font-weight: 700; }
+.btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 36px rgba(245,180,0,0.4); }
+.btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border-strong); }
+.btn-ghost:hover { background: var(--bg-soft); border-color: var(--blue); color: var(--blue-bright); }
+.btn-soft { background: var(--blue-soft); color: var(--blue-bright); }
+.btn-soft:hover { background: rgba(0,102,255,0.15); }
+.btn-danger { background: var(--danger); color: white; }
+.btn-danger:hover { background: #e62e4d; }
+.btn-sm { padding: 8px 16px; font-size: 0.85rem; border-radius: 10px; }
+.btn-lg { padding: 18px 32px; font-size: 1.05rem; border-radius: 14px; }
+.btn-icon { width: 40px; height: 40px; padding: 0; border-radius: 10px; }
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+[data-theme="dark"] .navbar { background: rgba(6,10,26,0.85); }
+.navbar.scrolled { box-shadow: var(--shadow-md); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; gap: 24px; }
+
+.logo {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  font-family: var(--font-display); font-weight: 800; font-size: 1.2rem;
+  letter-spacing: -0.02em; user-select: none;
+}
+.logo-mark {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: var(--gradient-1);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(0,102,255,0.3);
+  position: relative; overflow: hidden;
+}
+.logo-mark::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(135deg, transparent 40%, rgba(245,180,0,0.3) 50%, transparent 60%);
+  animation: shine 4s infinite;
+}
+.logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+.logo-text small { font-size: 0.65rem; color: var(--text-muted); font-weight: 500; letter-spacing: 0.1em; }
+
+.nav-menu { display: flex; align-items: center; gap: 4px; list-style: none; }
+.nav-menu li { position: relative; }
+.nav-menu a {
+  display: flex; align-items: center; gap: 6px;
+  padding: 10px 14px; border-radius: 10px;
+  font-size: 0.9rem; font-weight: 500; color: var(--text-soft);
+  transition: all 0.2s;
+}
+.nav-menu a:hover, .nav-menu a.active {
+  color: var(--blue-bright); background: var(--blue-soft);
+}
+.nav-menu .has-dropdown::after { content: '\f078'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 0.65rem; margin-left: 4px; }
+.dropdown {
+  position: absolute; top: calc(100% + 8px); left: 0;
+  min-width: 240px; background: var(--bg-elevated);
+  border: 1px solid var(--border); border-radius: 14px;
+  padding: 8px; box-shadow: var(--shadow-lg);
+  opacity: 0; visibility: hidden; transform: translateY(8px);
+  transition: all 0.25s ease;
+}
+.nav-menu li:hover .dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+.dropdown a { padding: 10px 12px; font-size: 0.85rem; border-radius: 8px; }
+.dropdown a:hover { background: var(--bg-soft); }
+.dropdown-divider { height: 1px; background: var(--border); margin: 4px 0; }
+
+.nav-actions { display: flex; align-items: center; gap: 12px; }
+
+.theme-toggle {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: var(--bg-soft); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: all 0.2s; color: var(--text);
+}
+.theme-toggle:hover { border-color: var(--blue); color: var(--blue-bright); }
+
+.mobile-menu-btn { display: none; }
+
+@media (max-width: 1024px) {
+  .nav-menu { display: none; }
+  .mobile-menu-btn {
+    display: flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; border-radius: 10px;
+    background: var(--bg-soft); border: 1px solid var(--border);
+    cursor: pointer; color: var(--text);
+  }
+  .nav-actions .btn:not(.theme-toggle) { display: none; }
+}
+
+.mobile-nav {
+  position: fixed; top: 70px; left: 0; right: 0; bottom: 0;
+  background: var(--bg); z-index: 999;
+  padding: 24px; overflow-y: auto;
+  transform: translateX(100%); transition: transform 0.3s ease;
+}
+.mobile-nav.open { transform: translateX(0); }
+.mobile-nav a {
+  display: block; padding: 14px 16px; border-radius: 12px;
+  color: var(--text); font-weight: 500; margin-bottom: 4px;
+  background: var(--bg-card); border: 1px solid var(--border);
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero {
+  position: relative; min-height: 100vh; padding: 120px 0 80px;
+  display: flex; align-items: center; overflow: hidden;
+  background: var(--bg);
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: var(--gradient-hero);
+  pointer-events: none;
+}
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 60px 60px; opacity: 0.4;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+  pointer-events: none;
+}
+.hero-orb {
+  position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.5;
+  pointer-events: none; animation: float 12s ease-in-out infinite;
+}
+.hero-orb-1 { width: 400px; height: 400px; background: var(--blue); top: 10%; right: -100px; }
+.hero-orb-2 { width: 300px; height: 300px; background: var(--gold); bottom: 10%; left: -80px; animation-delay: -6s; }
+
+.hero-content { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 0 24px; width: 100%; }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 8px 16px; border-radius: 100px;
+  background: var(--bg-elevated); border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm); margin-bottom: 24px;
+  font-size: 0.85rem; font-weight: 500;
+}
+.hero-badge .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--success); position: relative; }
+.hero-badge .pulse::after {
+  content: ''; position: absolute; inset: -4px; border-radius: 50%;
+  background: var(--success); opacity: 0.4; animation: ping 2s infinite;
+}
+
+.hero h1 { margin-bottom: 24px; }
+.hero h1 .highlight {
+  position: relative; display: inline-block;
+  background: var(--gradient-gold);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-subtitle {
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem); color: var(--text-soft);
+  max-width: 640px; margin-bottom: 40px; line-height: 1.7;
+}
+.hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 60px; }
+
+.hero-stats {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px;
+  padding: 28px 32px; background: var(--bg-elevated);
+  border: 1px solid var(--border); border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg); position: relative; overflow: hidden;
+}
+.hero-stats::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: var(--gradient-blue);
+}
+.stat-item { text-align: center; }
+.stat-value {
+  font-family: var(--font-display); font-weight: 800;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  background: var(--gradient-blue);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1;
+}
+.stat-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 6px; font-weight: 500; }
+.stat-divider { width: 1px; background: var(--border); }
+
+@media (max-width: 768px) {
+  .hero-stats { grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 20px; }
+  .stat-divider { display: none; }
+  .hero-cta .btn { flex: 1; min-width: 140px; }
+}
+
+/* ============================================
+   SECTION HEADERS
+   ============================================ */
+.section-header { text-align: center; max-width: 720px; margin: 0 auto 60px; }
+.section-header.left { text-align: left; margin-left: 0; }
+.section-header h2 { margin: 16px 0 16px; }
+.section-header p { font-size: 1.05rem; }
+
+/* ============================================
+   CARDS
+   ============================================ */
+.card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 28px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative; overflow: hidden;
+}
+.card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: var(--blue); }
+
+.card-icon {
+  width: 56px; height: 56px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; margin-bottom: 20px;
+  background: var(--blue-soft); color: var(--blue-bright);
+}
+.card-icon.gold { background: var(--gold-soft); color: var(--gold); }
+.card-icon.purple { background: rgba(124,92,255,0.12); color: var(--purple); }
+.card-icon.cyan { background: rgba(0,212,255,0.12); color: var(--cyan); }
+.card-icon.success { background: rgba(0,200,150,0.12); color: var(--success); }
+.card-icon.danger { background: rgba(255,59,92,0.12); color: var(--danger); }
+
+.card-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+.card-desc { color: var(--text-soft); font-size: 0.9rem; line-height: 1.6; }
+.card-meta { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--text-muted); }
+
+.tag {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 4px 10px; border-radius: 100px;
+  font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;
+}
+.tag-blue { background: var(--blue-soft); color: var(--blue-bright); }
+.tag-gold { background: var(--gold-soft); color: var(--gold); }
+.tag-success { background: rgba(0,200,150,0.12); color: var(--success); }
+.tag-purple { background: rgba(124,92,255,0.12); color: var(--purple); }
+.tag-danger { background: rgba(255,59,92,0.12); color: var(--danger); }
+.tag-warning { background: rgba(255,149,0,0.12); color: var(--warning); }
+
+/* ============================================
+   MATERI / SUBJECT CARDS
+   ============================================ */
+.subject-section { padding: 80px 0; }
+.subject-tabs {
+  display: flex; gap: 8px; padding: 6px;
+  background: var(--bg-soft); border-radius: 14px;
+  margin-bottom: 40px; width: fit-content; margin-left: auto; margin-right: auto;
+}
+.subject-tab {
+  padding: 10px 24px; border-radius: 10px; cursor: pointer;
+  font-weight: 600; font-size: 0.9rem; color: var(--text-soft);
+  transition: all 0.2s; border: none; background: transparent;
+}
+.subject-tab.active { background: var(--bg-elevated); color: var(--blue-bright); box-shadow: var(--shadow-sm); }
+.subject-tab:hover:not(.active) { color: var(--text); }
+
+.subject-panel { display: none; animation: fadeIn 0.4s ease; }
+.subject-panel.active { display: block; }
+
+.subject-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 28px;
+  transition: all 0.3s; cursor: pointer; position: relative; overflow: hidden;
+}
+.subject-card::before {
+  content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px;
+  background: var(--gradient-blue); transform: scaleX(0); transform-origin: left;
+  transition: transform 0.4s;
+}
+.subject-card:hover::before { transform: scaleX(1); }
+.subject-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+.subject-card-header { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+.subject-card-icon {
+  width: 52px; height: 52px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; flex-shrink: 0;
+}
+.subject-card h4 { font-size: 1.15rem; margin-bottom: 4px; }
+.subject-card .level { font-size: 0.8rem; color: var(--text-muted); }
+
+.topic-list { list-style: none; padding: 0; }
+.topic-list li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 0; font-size: 0.88rem; color: var(--text-soft);
+  border-bottom: 1px solid var(--border);
+}
+.topic-list li:last-child { border-bottom: none; }
+.topic-list li i { color: var(--blue-bright); font-size: 0.8rem; width: 16px; }
+.topic-list li .badge-lvl {
+  margin-left: auto; font-size: 0.65rem; padding: 2px 8px;
+  border-radius: 100px; background: var(--bg-soft); color: var(--text-muted);
+  font-weight: 600;
+}
+
+.level-pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; }
+.level-pill {
+  padding: 4px 12px; border-radius: 100px; font-size: 0.7rem;
+  font-weight: 600; background: var(--bg-soft); color: var(--text-soft);
+}
+.level-pill.active { background: var(--blue); color: white; }
+
+/* ============================================
+   BANK SOAL SECTION
+   ============================================ */
+.bank-soal-section {
+  background: var(--bg-soft); border-radius: var(--radius-xl);
+  padding: 80px 40px; margin: 40px 24px; position: relative; overflow: hidden;
+}
+.bank-soal-section::before {
+  content: ''; position: absolute; top: -100px; right: -100px;
+  width: 400px; height: 400px; border-radius: 50%;
+  background: radial-gradient(circle, var(--blue-soft), transparent 70%);
+  pointer-events: none;
+}
+.bank-feature {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 16px; background: var(--bg-card);
+  border: 1px solid var(--border); border-radius: var(--radius);
+  transition: all 0.2s;
+}
+.bank-feature:hover { border-color: var(--blue); transform: translateY(-2px); }
+.bank-feature i { font-size: 1.2rem; color: var(--blue-bright); margin-top: 2px; }
+.bank-feature h5 { font-size: 0.95rem; margin-bottom: 4px; }
+.bank-feature p { font-size: 0.8rem; color: var(--text-muted); margin: 0; }
+
+.soal-counter {
+  display: flex; align-items: center; justify-content: center; gap: 32px;
+  padding: 24px; background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); margin-top: 32px;
+}
+.counter-item { text-align: center; }
+.counter-num { font-family: var(--font-display); font-size: 2rem; font-weight: 800; color: var(--blue-bright); }
+.counter-label { font-size: 0.8rem; color: var(--text-muted); }
+
+/* ============================================
+   SIMULASI CBT
+   ============================================ */
+.simulasi-section { padding: 80px 0; }
+.simulasi-preview {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-xl); overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.simulasi-header {
+  padding: 24px 32px; background: var(--gradient-1);
+  display: flex; align-items: center; justify-content: space-between;
+  color: white;
+}
+.simulasi-header h4 { color: white; }
+.simulasi-timer {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 16px; background: rgba(255,255,255,0.15);
+  border-radius: 100px; font-family: var(--font-mono); font-weight: 600;
+}
+.simulasi-body { padding: 32px; }
+.simulasi-question {
+  padding: 24px; background: var(--bg-soft); border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+.simulasi-question p { color: var(--text); font-weight: 500; margin-bottom: 16px; }
+.simulasi-options { display: grid; gap: 10px; }
+.simulasi-option {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 16px; background: var(--bg-card);
+  border: 1px solid var(--border); border-radius: 10px;
+  cursor: pointer; transition: all 0.2s; font-size: 0.9rem;
+}
+.simulasi-option:hover { border-color: var(--blue); background: var(--blue-soft); }
+.simulasi-option.selected { border-color: var(--blue); background: var(--blue-soft); color: var(--blue-bright); }
+.simulasi-option .opt-letter {
+  width: 28px; height: 28px; border-radius: 8px;
+  background: var(--bg-soft); display: flex; align-items: center; justify-content: center;
+  font-weight: 600; font-size: 0.8rem; flex-shrink: 0;
+}
+.simulasi-option.selected .opt-letter { background: var(--blue); color: white; }
+
+/* ============================================
+   ROADMAP
+   ============================================ */
+.roadmap-section { padding: 80px 0; background: var(--bg-soft); }
+.roadmap-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 32px;
+  position: relative; transition: all 0.3s;
+}
+.roadmap-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.roadmap-card.featured { border-color: var(--gold); background: linear-gradient(135deg, var(--bg-card) 0%, rgba(245,180,0,0.04) 100%); }
+.roadmap-badge {
+  position: absolute; top: -12px; right: 24px;
+  padding: 4px 12px; background: var(--gradient-gold); color: #0a1530;
+  border-radius: 100px; font-size: 0.7rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.05em;
+}
+.roadmap-duration {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px; background: var(--blue-soft); color: var(--blue-bright);
+  border-radius: 100px; font-size: 0.8rem; font-weight: 600;
+  margin-bottom: 16px;
+}
+.roadmap-card.featured .roadmap-duration { background: var(--gold-soft); color: var(--gold); }
+.roadmap-card h4 { font-size: 1.4rem; margin-bottom: 8px; }
+.roadmap-card .desc { font-size: 0.9rem; color: var(--text-soft); margin-bottom: 20px; }
+.roadmap-features { list-style: none; padding: 0; margin-bottom: 24px; }
+.roadmap-features li {
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 0; font-size: 0.88rem; color: var(--text-soft);
+}
+.roadmap-features li i { color: var(--success); font-size: 0.85rem; }
+.roadmap-card.featured .roadmap-features li i { color: var(--gold); }
+
+/* ============================================
+   TARGET NILAI
+   ============================================ */
+.target-section { padding: 80px 0; }
+.target-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 28px;
+  position: relative; overflow: hidden;
+}
+.target-card.jenjang-sd { border-top: 4px solid var(--cyan); }
+.target-card.jenjang-smp { border-top: 4px solid var(--purple); }
+.target-card.jenjang-sma { border-top: 4px solid var(--gold); }
+.target-card h4 { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+.target-list { list-style: none; padding: 0; }
+.target-list li {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 0; border-bottom: 1px solid var(--border);
+}
+.target-list li:last-child { border-bottom: none; }
+.target-list .target-label { font-size: 0.88rem; color: var(--text-soft); }
+.target-list .target-value {
+  font-family: var(--font-mono); font-weight: 700; font-size: 0.95rem;
+  padding: 4px 12px; border-radius: 8px; background: var(--bg-soft);
+}
+.target-list .target-value.elite { background: var(--gold-soft); color: var(--gold); }
+.target-list .target-value.nasional { background: var(--blue-soft); color: var(--blue-bright); }
+.target-list .target-value.kompetitif { background: rgba(124,92,255,0.12); color: var(--purple); }
+.target-disclaimer {
+  margin-top: 24px; padding: 14px 18px; background: var(--bg-soft);
+  border-radius: var(--radius); font-size: 0.8rem; color: var(--text-muted);
+  display: flex; align-items: flex-start; gap: 10px;
+}
+
+/* ============================================
+   BUKU REKOMENDASI
+   ============================================ */
+.buku-section { padding: 80px 0; background: var(--bg-soft); }
+.book-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 20px;
+  display: flex; gap: 16px; transition: all 0.2s;
+}
+.book-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--blue); }
+.book-cover {
+  width: 70px; height: 100px; border-radius: 8px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; color: white; font-weight: 700;
+  background: var(--gradient-1); text-align: center; padding: 8px;
+  font-size: 0.65rem; line-height: 1.2;
+}
+.book-cover.c1 { background: linear-gradient(135deg, #0a1f44, #0066ff); }
+.book-cover.c2 { background: linear-gradient(135deg, #7c5cff, #00d4ff); }
+.book-cover.c3 { background: linear-gradient(135deg, #f5b400, #ff9500); }
+.book-cover.c4 { background: linear-gradient(135deg, #00c896, #00d4ff); }
+.book-cover.c5 { background: linear-gradient(135deg, #ff3b5c, #7c5cff); }
+.book-info { flex: 1; }
+.book-info h5 { font-size: 0.95rem; margin-bottom: 4px; line-height: 1.3; }
+.book-info p { font-size: 0.78rem; color: var(--text-muted); margin: 0; }
+.book-tag { display: inline-block; margin-top: 6px; font-size: 0.7rem; padding: 2px 8px; border-radius: 100px; background: var(--bg-soft); color: var(--text-soft); }
+
+/* ============================================
+   DASHBOARD PREVIEW
+   ============================================ */
+.dashboard-section { padding: 80px 0; }
+.dashboard-preview {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
+}
+.dashboard-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-xl); overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.dashboard-card-header {
+  padding: 24px 28px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--bg-soft);
+}
+.dashboard-card-header h4 { display: flex; align-items: center; gap: 10px; }
+.dashboard-card-body { padding: 28px; }
+
+.progress-item { margin-bottom: 20px; }
+.progress-item:last-child { margin-bottom: 0; }
+.progress-label { display: flex; justify-content: space-between; margin-bottom: 8px; font-size: 0.85rem; }
+.progress-label span:last-child { font-weight: 600; color: var(--blue-bright); }
+.progress-bar {
+  height: 8px; background: var(--bg-soft); border-radius: 100px;
+  overflow: hidden; position: relative;
+}
+.progress-fill {
+  height: 100%; border-radius: 100px; background: var(--gradient-blue);
+  transition: width 1s ease; position: relative;
+}
+.progress-fill::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  animation: shimmer 2s infinite;
+}
+.progress-fill.gold { background: var(--gradient-gold); }
+
+.medal-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+.medal-item {
+  aspect-ratio: 1; border-radius: 12px; display: flex;
+  align-items: center; justify-content: center; flex-direction: column;
+  background: var(--bg-soft); border: 1px solid var(--border);
+  transition: all 0.2s;
+}
+.medal-item.achieved { background: var(--gold-soft); border-color: var(--gold); }
+.medal-item i { font-size: 1.4rem; color: var(--text-muted); margin-bottom: 4px; }
+.medal-item.achieved i { color: var(--gold); }
+.medal-item span { font-size: 0.65rem; color: var(--text-muted); font-weight: 600; }
+.medal-item.achieved span { color: var(--gold-deep); }
+
+.stat-mini-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.stat-mini {
+  padding: 16px; background: var(--bg-soft); border-radius: var(--radius);
+  text-align: center;
+}
+.stat-mini-value { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--text); }
+.stat-mini-label { font-size: 0.75rem; color: var(--text-muted); margin-top: 4px; }
+
+@media (max-width: 768px) {
+  .dashboard-preview { grid-template-columns: 1fr; }
+}
+
+/* ============================================
+   AI TUTOR
+   ============================================ */
+.ai-tutor-section { padding: 80px 0; position: relative; }
+.ai-tutor-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-xl); overflow: hidden;
+  box-shadow: var(--shadow-lg); position: relative;
+}
+.ai-tutor-header {
+  padding: 32px; background: var(--gradient-1); color: white;
+  position: relative; overflow: hidden;
+}
+.ai-tutor-header::before {
+  content: ''; position: absolute; top: -50%; right: -10%;
+  width: 300px; height: 300px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(245,180,0,0.2), transparent 70%);
+}
+.ai-tutor-header h3 { color: white; margin-bottom: 8px; }
+.ai-tutor-header p { color: rgba(255,255,255,0.8); margin: 0; }
+.ai-tutor-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px; background: rgba(255,255,255,0.15);
+  border-radius: 100px; font-size: 0.8rem; margin-bottom: 16px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+.ai-tutor-body { padding: 32px; }
+.ai-chat-box {
+  background: var(--bg-soft); border-radius: var(--radius);
+  padding: 20px; margin-bottom: 20px; min-height: 200px;
+  max-height: 320px; overflow-y: auto;
+}
+.ai-message { margin-bottom: 16px; }
+.ai-message.user { text-align: right; }
+.ai-message-bubble {
+  display: inline-block; padding: 12px 16px; border-radius: 14px;
+  max-width: 80%; font-size: 0.88rem; line-height: 1.5;
+}
+.ai-message.user .ai-message-bubble { background: var(--blue); color: white; border-bottom-right-radius: 4px; }
+.ai-message.bot .ai-message-bubble { background: var(--bg-card); border: 1px solid var(--border); border-bottom-left-radius: 4px; }
+.ai-input-group { display: flex; gap: 12px; }
+.ai-input {
+  flex: 1; padding: 14px 18px; border-radius: 12px;
+  border: 1px solid var(--border); background: var(--bg-card);
+  color: var(--text); font-family: var(--font-body); font-size: 0.9rem;
+  transition: border 0.2s;
+}
+.ai-input:focus { outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px var(--blue-soft); }
+.ai-features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 24px; }
+.ai-feature {
+  padding: 14px; background: var(--bg-soft); border-radius: var(--radius);
+  text-align: center; transition: all 0.2s; cursor: pointer;
+  border: 1px solid transparent;
+}
+.ai-feature:hover { border-color: var(--blue); background: var(--blue-soft); }
+.ai-feature i { font-size: 1.2rem; color: var(--blue-bright); margin-bottom: 6px; }
+.ai-feature p { font-size: 0.78rem; margin: 0; color: var(--text-soft); font-weight: 500; }
+
+@media (max-width: 768px) { .ai-features { grid-template-columns: repeat(2, 1fr); } }
+
+/* ============================================
+   GAMIFIKASI
+   ============================================ */
+.gamifikasi-section { padding: 80px 0; background: var(--bg-soft); }
+.gamifikasi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.gamifikasi-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 24px; text-align: center;
+  transition: all 0.2s;
+}
+.gamifikasi-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.gamifikasi-icon {
+  width: 56px; height: 56px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; margin: 0 auto 16px;
+}
+.gamifikasi-card h4 { font-size: 1rem; margin-bottom: 6px; }
+.gamifikasi-card p { font-size: 0.8rem; color: var(--text-muted); }
+
+.xp-bar { height: 8px; background: var(--bg-soft); border-radius: 100px; margin: 12px 0; overflow: hidden; }
+.xp-fill { height: 100%; background: var(--gradient-gold); border-radius: 100px; }
+
+.badge-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 12px; }
+.badge-item {
+  aspect-ratio: 1; border-radius: 8px; background: var(--bg-soft);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1rem; color: var(--text-muted);
+}
+.badge-item.unlocked { background: var(--gold-soft); color: var(--gold); }
+
+@media (max-width: 768px) { .gamifikasi-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* ============================================
+   RANKING
+   ============================================ */
+.ranking-section { padding: 80px 0; }
+.ranking-table {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.ranking-row {
+  display: grid; grid-template-columns: 60px 1fr 100px 120px 100px;
+  align-items: center; padding: 16px 24px;
+  border-bottom: 1px solid var(--border); transition: background 0.2s;
+}
+.ranking-row:hover { background: var(--bg-soft); }
+.ranking-row.header { background: var(--bg-soft); font-weight: 600; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.ranking-row:last-child { border-bottom: none; }
+.rank-position {
+  font-family: var(--font-display); font-weight: 800; font-size: 1.2rem;
+  width: 40px; height: 40px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--bg-soft);
+}
+.rank-position.top-1 { background: var(--gradient-gold); color: #0a1530; }
+.rank-position.top-2 { background: linear-gradient(135deg, #c0c5ce, #e8ebf0); color: #0a1530; }
+.rank-position.top-3 { background: linear-gradient(135deg, #cd7f32, #e6a35c); color: white; }
+.rank-user { display: flex; align-items: center; gap: 12px; }
+.rank-avatar {
+  width: 36px; height: 36px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.85rem; color: white;
+}
+.rank-name { font-weight: 600; font-size: 0.9rem; }
+.rank-school { font-size: 0.75rem; color: var(--text-muted); }
+.rank-score { font-family: var(--font-mono); font-weight: 700; color: var(--blue-bright); }
+.rank-medal { font-size: 1.1rem; }
+
+@media (max-width: 768px) {
+  .ranking-row { grid-template-columns: 50px 1fr 80px; padding: 12px 16px; font-size: 0.85rem; }
+  .ranking-row .rank-school, .ranking-row .rank-medal { display: none; }
+  .ranking-row.header { font-size: 0.7rem; }
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background: var(--bg-elevated); border-top: 1px solid var(--border);
+  padding: 60px 0 30px; margin-top: 40px;
+}
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+.footer-brand p { font-size: 0.88rem; margin: 16px 0; max-width: 320px; }
+.footer-social { display: flex; gap: 10px; }
+.footer-social a {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: var(--bg-soft); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-soft); transition: all 0.2s;
+}
+.footer-social a:hover { color: var(--blue-bright); border-color: var(--blue); transform: translateY(-2px); }
+.footer-col h5 { font-size: 0.95rem; margin-bottom: 16px; }
+.footer-col ul { list-style: none; padding: 0; }
+.footer-col ul li { margin-bottom: 10px; }
+.footer-col ul a { color: var(--text-soft); font-size: 0.85rem; transition: color 0.2s; }
+.footer-col ul a:hover { color: var(--blue-bright); }
+.footer-bottom {
+  padding-top: 24px; border-top: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 0.82rem; color: var(--text-muted);
+}
+@media (max-width: 768px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-direction: column; gap: 12px; text-align: center; }
+}
+
+/* ============================================
+   MODAL
+   ============================================ */
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(6,10,26,0.7);
+  backdrop-filter: blur(8px); z-index: 2000;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px; opacity: 0; visibility: hidden;
+  transition: all 0.3s;
+}
+.modal-overlay.active { opacity: 1; visibility: visible; }
+.modal {
+  background: var(--bg-elevated); border: 1px solid var(--border);
+  border-radius: var(--radius-xl); max-width: 500px; width: 100%;
+  padding: 32px; box-shadow: var(--shadow-lg);
+  transform: scale(0.9); transition: transform 0.3s;
+  max-height: 90vh; overflow-y: auto;
+}
+.modal-overlay.active .modal { transform: scale(1); }
+.modal-large { max-width: 900px; }
+.modal-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.modal-header h3 { display: flex; align-items: center; gap: 10px; }
+.modal-close {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: var(--bg-soft); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; color: var(--text); transition: all 0.2s;
+}
+.modal-close:hover { background: var(--danger); color: white; border-color: var(--danger); }
+
+/* ============================================
+   FORM
+   ============================================ */
+.form-group { margin-bottom: 18px; }
+.form-label {
+  display: block; font-size: 0.85rem; font-weight: 600;
+  color: var(--text); margin-bottom: 8px;
+}
+.form-label .req { color: var(--danger); }
+.form-input, .form-select, .form-textarea {
+  width: 100%; padding: 12px 16px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--bg-card);
+  color: var(--text); font-family: var(--font-body); font-size: 0.9rem;
+  transition: all 0.2s;
+}
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  outline: none; border-color: var(--blue);
+  box-shadow: 0 0 0 3px var(--blue-soft);
+}
+.form-textarea { resize: vertical; min-height: 100px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-hint { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; }
+
+/* ============================================
+   ADMIN PANEL
+   ============================================ */
+.admin-panel { padding: 100px 0 60px; min-height: 100vh; background: var(--bg-soft); }
+.admin-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 32px; flex-wrap: wrap; gap: 16px;
+}
+.admin-title { display: flex; align-items: center; gap: 14px; }
+.admin-title-icon {
+  width: 48px; height: 48px; border-radius: 12px;
+  background: var(--gradient-1); display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-size: 1.2rem;
+}
+.admin-title h2 { margin: 0; }
+.admin-title p { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
+
+.admin-tabs {
+  display: flex; gap: 4px; padding: 6px; background: var(--bg-card);
+  border-radius: 14px; border: 1px solid var(--border);
+  margin-bottom: 24px; overflow-x: auto;
+}
+.admin-tab {
+  padding: 10px 18px; border-radius: 10px; cursor: pointer;
+  font-weight: 600; font-size: 0.85rem; color: var(--text-soft);
+  transition: all 0.2s; border: none; background: transparent;
+  white-space: nowrap; display: flex; align-items: center; gap: 8px;
+}
+.admin-tab.active { background: var(--blue); color: white; }
+.admin-tab:hover:not(.active) { background: var(--bg-soft); color: var(--text); }
+.admin-tab i { font-size: 0.85rem; }
+
+.admin-panel-content { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; }
+.admin-table { width: 100%; border-collapse: collapse; }
+.admin-table th {
+  text-align: left; padding: 14px 20px; background: var(--bg-soft);
+  font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--text-muted); font-weight: 600;
+  border-bottom: 1px solid var(--border);
+}
+.admin-table td { padding: 14px 20px; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover { background: var(--bg-soft); }
+.admin-table .actions { display: flex; gap: 6px; }
+.admin-table .action-btn {
+  width: 32px; height: 32px; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--bg-card);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; color: var(--text-soft); transition: all 0.2s;
+}
+.admin-table .action-btn:hover { color: var(--blue-bright); border-color: var(--blue); }
+.admin-table .action-btn.danger:hover { color: var(--danger); border-color: var(--danger); }
+
+.admin-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 20px; border-bottom: 1px solid var(--border);
+  gap: 12px; flex-wrap: wrap;
+}
+.admin-search {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 14px; background: var(--bg-soft); border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.admin-search input { border: none; background: transparent; color: var(--text); outline: none; font-size: 0.85rem; width: 200px; }
+.admin-search i { color: var(--text-muted); font-size: 0.85rem; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+.stat-card {
+  padding: 20px; background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); display: flex; align-items: center; gap: 16px;
+}
+.stat-card-icon {
+  width: 48px; height: 48px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem; flex-shrink: 0;
+}
+.stat-card-info h4 { font-size: 1.5rem; margin: 0; font-family: var(--font-display); }
+.stat-card-info p { font-size: 0.78rem; color: var(--text-muted); margin: 0; }
+
+@media (max-width: 768px) { .stat-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* ============================================
+   TOAST
+   ============================================ */
+.toast-container {
+  position: fixed; top: 90px; right: 24px; z-index: 3000;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.toast {
+  background: var(--bg-elevated); border: 1px solid var(--border);
+  border-left: 4px solid var(--blue); border-radius: var(--radius);
+  padding: 14px 20px; box-shadow: var(--shadow-lg);
+  display: flex; align-items: center; gap: 12px;
+  min-width: 280px; max-width: 400px;
+  animation: slideInRight 0.3s ease;
+}
+.toast.success { border-left-color: var(--success); }
+.toast.error { border-left-color: var(--danger); }
+.toast.warning { border-left-color: var(--warning); }
+.toast i { font-size: 1.1rem; }
+.toast.success i { color: var(--success); }
+.toast.error i { color: var(--danger); }
+.toast.warning i { color: var(--warning); }
+.toast.info i { color: var(--blue-bright); }
+.toast-content { flex: 1; }
+.toast-title { font-weight: 600; font-size: 0.88rem; }
+.toast-msg { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+
+/* ============================================
+   CBT MODAL (SIMULASI)
+   ============================================ */
+.cbt-overlay {
+  position: fixed; inset: 0; background: var(--bg);
+  z-index: 2500; display: none; flex-direction: column;
+  overflow: hidden;
+}
+.cbt-overlay.active { display: flex; }
+.cbt-topbar {
+  padding: 16px 24px; background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+}
+.cbt-timer {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 20px; background: var(--bg-soft); border-radius: 12px;
+  font-family: var(--font-mono); font-weight: 700; font-size: 1.1rem;
+  border: 2px solid var(--border-strong);
+}
+.cbt-timer.warning { border-color: var(--warning); color: var(--warning); }
+.cbt-timer.danger { border-color: var(--danger); color: var(--danger); animation: pulse 1s infinite; }
+.cbt-body { flex: 1; overflow-y: auto; padding: 32px; }
+.cbt-container { max-width: 800px; margin: 0 auto; }
+.cbt-question-num { font-family: var(--font-mono); color: var(--blue-bright); font-weight: 700; margin-bottom: 12px; }
+.cbt-question-text { font-size: 1.1rem; line-height: 1.7; margin-bottom: 24px; color: var(--text); }
+.cbt-options { display: grid; gap: 12px; }
+.cbt-option {
+  display: flex; align-items: center; gap: 16px;
+  padding: 16px 20px; background: var(--bg-card);
+  border: 2px solid var(--border); border-radius: 14px;
+  cursor: pointer; transition: all 0.2s; font-size: 0.95rem;
+}
+.cbt-option:hover { border-color: var(--blue); background: var(--blue-soft); }
+.cbt-option.selected { border-color: var(--blue); background: var(--blue-soft); }
+.cbt-option-letter {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: var(--bg-soft); display: flex; align-items: center; justify-content: center;
+  font-weight: 700; flex-shrink: 0;
+}
+.cbt-option.selected .cbt-option-letter { background: var(--blue); color: white; }
+.cbt-nav {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border);
+}
+.cbt-progress { display: flex; gap: 6px; flex-wrap: wrap; margin: 24px 0; }
+.cbt-progress-dot {
+  width: 36px; height: 36px; border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.78rem; font-weight: 600; cursor: pointer;
+  background: var(--bg-soft); color: var(--text-soft);
+  border: 1px solid var(--border); transition: all 0.2s;
+}
+.cbt-progress-dot.answered { background: var(--blue); color: white; border-color: var(--blue); }
+.cbt-progress-dot.current { border-color: var(--gold); border-width: 2px; }
+.cbt-progress-dot:hover { transform: scale(1.1); }
+
+.cbt-result { text-align: center; padding: 40px 20px; }
+.cbt-result-score {
+  font-family: var(--font-display); font-size: 4rem; font-weight: 800;
+  background: var(--gradient-gold);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 20px 0;
+}
+.cbt-result-stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  margin: 32px 0; max-width: 600px; margin-left: auto; margin-right: auto;
+}
+.cbt-result-stat {
+  padding: 20px; background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.cbt-result-stat h4 { font-size: 1.5rem; font-family: var(--font-display); }
+.cbt-result-stat p { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+@keyframes ping {
+  0% { transform: scale(1); opacity: 0.4; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-30px) translateX(20px); }
+}
+@keyframes shine {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes countUp {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.fade-in { opacity: 0; transform: translateY(20px); transition: all 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+.reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+.spinner {
+  width: 20px; height: 20px; border: 2px solid var(--border);
+  border-top-color: var(--blue); border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* ============================================
+   MISC
+   ============================================ */
+.empty-state {
+  text-align: center; padding: 60px 20px; color: var(--text-muted);
+}
+.empty-state i { font-size: 3rem; margin-bottom: 16px; opacity: 0.5; }
+.empty-state h4 { margin-bottom: 8px; }
+.empty-state p { font-size: 0.9rem; }
+
+.notification-dot {
+  position: absolute; top: 6px; right: 6px;
+  width: 8px; height: 8px; background: var(--danger);
+  border-radius: 50%; border: 2px solid var(--bg-elevated);
+}
+
+.section-divider {
+  height: 1px; background: linear-gradient(90deg, transparent, var(--border), transparent);
+  margin: 40px 0;
+}
+
+.kbd {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 2px 8px; background: var(--bg-soft); border: 1px solid var(--border);
+  border-radius: 6px; font-family: var(--font-mono); font-size: 0.75rem;
+  box-shadow: 0 2px 0 var(--border);
+}
+
+.logo-click-hint {
+  position: absolute; bottom: -28px; left: 50%; transform: translateX(-50%);
+  font-size: 0.65rem; color: var(--text-muted); white-space: nowrap;
+  opacity: 0; transition: opacity 0.3s; pointer-events: none;
+}
+.logo:hover .logo-click-hint { opacity: 0.6; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================
+     NAVIGATION
+     ============================================ -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <div class="logo" id="logoBtn" style="position:relative;" title="SIAP OLIMPIADE 2026">
+      <div class="logo-mark"><i class="fas fa-medal"></i></div>
+      <div class="logo-text">
+        <span>SIAP OLIMPIADE</span>
+        <small>EDISI 2026</small>
+      </div>
+      <span class="logo-click-hint">Klik 7x untuk Admin</span>
+    </div>
+
+    <ul class="nav-menu">
+      <li><a href="#beranda" class="active"><i class="fas fa-home"></i> Beranda</a></li>
+      <li>
+        <a href="#materi" class="has-dropdown"><i class="fas fa-book-open"></i> Materi</a>
+        <div class="dropdown">
+          <a href="#materi" data-jenjang="sd"><i class="fas fa-child"></i> Materi SD</a>
+          <a href="#materi" data-jenjang="smp"><i class="fas fa-user-graduate"></i> Materi SMP</a>
+          <a href="#materi" data-jenjang="sma"><i class="fas fa-brain"></i> Materi SMA</a>
+          <div class="dropdown-divider"></div>
+          <a href="#bank-soal"><i class="fas fa-question-circle"></i> Bank Soal</a>
+          <a href="#simulasi"><i class="fas fa-desktop"></i> Simulasi CBT</a>
+        </div>
+      </li>
+      <li><a href="#bank-soal"><i class="fas fa-question-circle"></i> Bank Soal</a></li>
+      <li><a href="#simulasi"><i class="fas fa-desktop"></i> Simulasi</a></li>
+      <li><a href="#ranking"><i class="fas fa-trophy"></i> Ranking</a></li>
+      <li><a href="#roadmap"><i class="fas fa-map-marked-alt"></i> Roadmap</a></li>
+      <li><a href="#ai-tutor"><i class="fas fa-robot"></i> AI Tutor</a></li>
+      <li>
+        <a href="#dashboard" class="has-dropdown"><i class="fas fa-th-large"></i> Dashboard</a>
+        <div class="dropdown">
+          <a href="#dashboard" data-dash="siswa"><i class="fas fa-user"></i> Dashboard Siswa</a>
+          <a href="#dashboard" data-dash="guru"><i class="fas fa-chalkboard-teacher"></i> Dashboard Guru</a>
+        </div>
+      </li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Ganti Tema">
+        <i class="fas fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="btn btn-soft btn-sm" onclick="openLoginModal()"><i class="fas fa-sign-in-alt"></i> Masuk</button>
+      <button class="btn btn-primary btn-sm" onclick="showToast('Daftar akun baru','Fitur registrasi akan tersedia segera','info')"><i class="fas fa-user-plus"></i> Daftar</button>
+      <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#beranda"><i class="fas fa-home"></i> Beranda</a>
+  <a href="#materi"><i class="fas fa-book-open"></i> Materi SD</a>
+  <a href="#materi"><i class="fas fa-book-open"></i> Materi SMP</a>
+  <a href="#materi"><i class="fas fa-book-open"></i> Materi SMA</a>
+  <a href="#bank-soal"><i class="fas fa-question-circle"></i> Bank Soal</a>
+  <a href="#simulasi"><i class="fas fa-desktop"></i> Simulasi</a>
+  <a href="#ranking"><i class="fas fa-trophy"></i> Ranking</a>
+  <a href="#roadmap"><i class="fas fa-map"></i> Roadmap</a>
+  <a href="#target"><i class="fas fa-bullseye"></i> Target Nilai</a>
+  <a href="#buku"><i class="fas fa-book"></i> Buku Referensi</a>
+  <a href="#ai-tutor"><i class="fas fa-robot"></i> AI Tutor</a>
+  <a href="#dashboard"><i class="fas fa-th-large"></i> Dashboard Siswa</a>
+  <a href="#dashboard"><i class="fas fa-chalkboard"></i> Dashboard Guru</a>
+</div>
+
+<!-- ============================================
+     HERO SECTION
+     ============================================ -->
+<section class="hero" id="beranda">
+  <div class="hero-grid"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="pulse"></span>
+      <span>Platform Persiapan Olimpiade #1 di Indonesia</span>
+    </div>
+
+    <h1>
+      Raih Medali Olimpiade<br>
+      Bersama <span class="highlight">SIAP OLIMPIADE 2026</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      Belajar terstruktur dari dasar hingga tingkat nasional. Materi lengkap untuk OSN, OSP, OSK, dan KSN jenjang SD, SMP, SMA — mengacu silabus resmi Puspresnas & BPTI.
+    </p>
+
+    <div class="hero-cta">
+      <button class="btn btn-primary btn-lg" onclick="scrollToSection('#materi')">
+        <i class="fas fa-graduation-cap"></i> Mulai Belajar
+      </button>
+      <button class="btn btn-gold btn-lg" onclick="startCBT()">
+        <i class="fas fa-desktop"></i> Simulasi Olimpiade
+      </button>
+      <button class="btn btn-ghost btn-lg" onclick="scrollToSection('#bank-soal')">
+        <i class="fas fa-database"></i> Bank Soal
+      </button>
+      <button class="btn btn-ghost btn-lg" onclick="scrollToSection('#ranking')">
+        <i class="fas fa-trophy"></i> Ranking Nasional
+      </button>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-value" data-count="50234">0</div>
+        <div class="stat-label">Siswa Aktif</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="1284">0</div>
+        <div class="stat-label">Guru Pembimbing</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="1850">0</div>
+        <div class="stat-label">Materi</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="22450">0</div>
+        <div class="stat-label">Soal Latihan</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-value" data-count="320">0</div>
+        <div class="stat-label">Simulasi</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     MATERI SECTION
+     ============================================ -->
+<section class="subject-section" id="materi">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow"><span class="dot"></span> Materi Olimpiade</span>
+      <h2>Materi Lengkap Jenjang <span class="gradient-text">SD, SMP, SMA</span></h2>
+      <p>Materi mendalam sesuai silabus resmi OSN dari Puspresnas. Dipetakan dari level Dasar hingga Olimpiade Internasional.</p>
+    </div>
+
+    <div class="subject-tabs">
+      <button class="subject-tab active" data-tab="sd">
+        <i class="fas fa-child"></i> SD
+      </button>
+      <button class="subject-tab" data-tab="smp">
+        <i class="fas fa-user-graduate"></i> SMP
+      </button>
+      <button class="subject-tab" data-tab="sma">
+        <i class="fas fa-brain"></i> SMA
+      </button>
+    </div>
+
+    <!-- PANEL SD -->
+    <div class="subject-panel active" id="panel-sd">
+      <div class="grid grid-3">
+        <div class="subject-card" onclick="showSubjectDetail('Matematika SD')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: var(--blue-soft); color: var(--blue-bright);">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <div>
+              <h4>Matematika Olimpiade</h4>
+              <div class="level">13 Topik • 4 Level</div>
+            </div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Bilangan <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Pecahan & Desimal <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Persentase, FPB & KPK <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Aljabar Dasar <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Geometri & Bangun Datar <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Bangun Ruang <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Logika & Kombinatorika Dasar <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Teori Bilangan Dasar <span class="badge-lvl">Olimpiade</span></li>
+          </ul>
+          <div class="level-pills">
+            <span class="level-pill active">Dasar</span>
+            <span class="level-pill">Menengah</span>
+            <span class="level-pill">Mahir</span>
+            <span class="level-pill">Olimpiade</span>
+          </div>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('IPA SD')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(0,200,150,0.12); color: var(--success);">
+              <i class="fas fa-flask"></i>
+            </div>
+            <div>
+              <h4>IPA Olimpiade</h4>
+              <div class="level">11 Topik • 4 Level</div>
+            </div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Makhluk Hidup <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Keanekaragaman Hayati <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Anatomi Manusia <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Sistem Organ <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Energi, Gaya & Listrik <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Magnet <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Tata Surya <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Metode Ilmiah & Eksperimen <span class="badge-lvl">Olimpiade</span></li>
+          </ul>
+          <div class="level-pills">
+            <span class="level-pill active">Dasar</span>
+            <span class="level-pill">Menengah</span>
+            <span class="level-pill">Mahir</span>
+            <span class="level-pill">Olimpiade</span>
+          </div>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('IPS SD')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(255,149,0,0.12); color: var(--warning);">
+              <i class="fas fa-globe-asia"></i>
+            </div>
+            <div>
+              <h4>IPS Olimpiade</h4>
+              <div class="level">7 Topik • 4 Level</div>
+            </div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Interaksi Sosial <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Lembaga Sosial <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Keragaman Budaya <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Globalisasi <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Ekonomi Dasar <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Sejarah Indonesia <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Geografi Indonesia <span class="badge-lvl">Olimpiade</span></li>
+          </ul>
+          <div class="level-pills">
+            <span class="level-pill active">Dasar</span>
+            <span class="level-pill">Menengah</span>
+            <span class="level-pill">Mahir</span>
+            <span class="level-pill">Olimpiade</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL SMP -->
+    <div class="subject-panel" id="panel-smp">
+      <div class="grid grid-3">
+        <div class="subject-card" onclick="showSubjectDetail('Matematika SMP')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: var(--blue-soft); color: var(--blue-bright);">
+              <i class="fas fa-square-root-alt"></i>
+            </div>
+            <div>
+              <h4>Matematika</h4>
+              <div class="level">7 Topik • OSN SMP</div>
+            </div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Aljabar <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Geometri <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Teori Bilangan <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Kombinatorika <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Statistik <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Peluang <span class="badge-lvl">Mahir</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('IPA SMP')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(0,200,150,0.12); color: var(--success);">
+              <i class="fas fa-atom"></i>
+            </div>
+            <div>
+              <h4>IPA Terpadu</h4>
+              <div class="level">3 Bidang • OSN SMP</div>
+            </div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Fisika Dasar <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Biologi Dasar <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Kimia Dasar <span class="badge-lvl">Menengah</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Informatika SMP')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(124,92,255,0.12); color: var(--purple);">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div>
+              <h4>Informatika</h4>
+              <div class="level">4 Topik • OSN SMP</div>
+            </div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Computational Thinking <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Algoritma <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Flowchart <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Pseudocode <span class="badge-lvl">Mahir</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL SMA -->
+    <div class="subject-panel" id="panel-sma">
+      <div class="grid grid-3">
+        <div class="subject-card" onclick="showSubjectDetail('Matematika SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: var(--blue-soft); color: var(--blue-bright);">
+              <i class="fas fa-infinity"></i>
+            </div>
+            <div><h4>Matematika</h4><div class="level">4 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Number Theory <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Algebra <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Geometry <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Combinatorics <span class="badge-lvl">Olimpiade</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Fisika SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(0,212,255,0.12); color: var(--cyan);">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <div><h4>Fisika</h4><div class="level">6 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Mekanika <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Fluida <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Termodinamika <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Gelombang & Optik <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Listrik Magnet <span class="badge-lvl">Olimpiade</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Kimia SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(0,200,150,0.12); color: var(--success);">
+              <i class="fas fa-vial"></i>
+            </div>
+            <div><h4>Kimia</h4><div class="level">4 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Kimia Fisik <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Organik <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Anorganik <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Analitik <span class="badge-lvl">Mahir</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Biologi SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(0,200,150,0.12); color: var(--success);">
+              <i class="fas fa-dna"></i>
+            </div>
+            <div><h4>Biologi</h4><div class="level">5 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Sel <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Genetika <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Evolusi <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Ekologi <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Fisiologi <span class="badge-lvl">Mahir</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Astronomi SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(124,92,255,0.12); color: var(--purple);">
+              <i class="fas fa-meteor"></i>
+            </div>
+            <div><h4>Astronomi</h4><div class="level">3 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Tata Surya <span class="badge-lvl">Dasar</span></li>
+            <li><i class="fas fa-circle-check"></i> Astrofisika <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Kosmologi <span class="badge-lvl">Olimpiade</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Informatika SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(255,59,92,0.12); color: var(--danger);">
+              <i class="fas fa-code"></i>
+            </div>
+            <div><h4>Informatika</h4><div class="level">4 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Algoritma <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Struktur Data <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Dynamic Programming <span class="badge-lvl">Olimpiade</span></li>
+            <li><i class="fas fa-circle-check"></i> Graph Theory <span class="badge-lvl">Olimpiade</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Geografi SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(255,149,0,0.12); color: var(--warning);">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <div><h4>Geografi</h4><div class="level">3 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> GIS <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Atmosfer & Hidrosfer <span class="badge-lvl">Menengah</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Kebumian SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: rgba(255,149,0,0.12); color: var(--warning);">
+              <i class="fas fa-volcano"></i>
+            </div>
+            <div><h4>Kebumian</h4><div class="level">3 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Geologi <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Vulkanologi <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Meteorologi <span class="badge-lvl">Mahir</span></li>
+          </ul>
+        </div>
+
+        <div class="subject-card" onclick="showSubjectDetail('Ekonomi SMA')">
+          <div class="subject-card-header">
+            <div class="subject-card-icon" style="background: var(--gold-soft); color: var(--gold);">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div><h4>Ekonomi</h4><div class="level">3 Bidang • OSN SMA</div></div>
+          </div>
+          <ul class="topic-list">
+            <li><i class="fas fa-circle-check"></i> Mikro <span class="badge-lvl">Menengah</span></li>
+            <li><i class="fas fa-circle-check"></i> Makro <span class="badge-lvl">Mahir</span></li>
+            <li><i class="fas fa-circle-check"></i> Akuntansi Dasar <span class="badge-lvl">Dasar</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     BANK SOAL SECTION
+     ============================================ -->
+<section class="bank-soal-section" id="bank-soal">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow gold"><span class="dot"></span> Database Soal</span>
+      <h2>Bank Soal <span class="gradient-text-gold">20.000+</span> Latihan Olimpiade</h2>
+      <p>Soal-soal berkualitas dengan pembahasan lengkap, video solusi, dan PDF download. Dipisah berdasarkan jenjang, level kesulitan, dan mata pelajaran.</p>
+    </div>
+
+    <div class="grid grid-4" style="margin-bottom: 32px;">
+      <div class="bank-feature">
+        <i class="fas fa-file-alt"></i>
+        <div><h5>Pembahasan Lengkap</h5><p>Step-by-step untuk setiap soal</p></div>
+      </div>
+      <div class="bank-feature">
+        <i class="fas fa-play-circle"></i>
+        <div><h5>Video Solusi</h5><p>Penjelasan visual oleh mentor</p></div>
+      </div>
+      <div class="bank-feature">
+        <i class="fas fa-file-pdf"></i>
+        <div><h5>PDF Download</h5><p>Unduh untuk offline learning</p></div>
+      </div>
+      <div class="bank-feature">
+        <i class="fas fa-tags"></i>
+        <div><h5>Kategori & Level</h5><p>Filter sesuai kebutuhan</p></div>
+      </div>
+    </div>
+
+    <div class="soal-counter">
+      <div class="counter-item">
+        <div class="counter-num" data-count="6800">0</div>
+        <div class="counter-label">Soal SD</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="counter-item">
+        <div class="counter-num" data-count="7400">0</div>
+        <div class="counter-label">Soal SMP</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="counter-item">
+        <div class="counter-num" data-count="8250">0</div>
+        <div class="counter-label">Soal SMA</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="counter-item">
+        <div class="counter-num">5</div>
+        <div class="counter-label">Level Kesulitan</div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top: 32px;">
+      <button class="btn btn-primary btn-lg" onclick="openBankSoalModal()">
+        <i class="fas fa-search"></i> Jelajahi Bank Soal
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     SIMULASI CBT SECTION
+     ============================================ -->
+<section class="simulasi-section" id="simulasi">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow"><span class="dot"></span> Simulasi Computer Based Test</span>
+      <h2>Latihan <span class="gradient-text">Simulasi Olimpiade</span> Seperti Aslinya</h2>
+      <p>Timer sesungguhnya, random soal, auto scoring, ranking, dan sertifikat. Rasakan pengalaman OSN yang sesungguhnya.</p>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="simulasi-preview">
+        <div class="simulasi-header">
+          <div>
+            <h4>Simulasi OSN Matematika SMA</h4>
+            <small style="opacity:0.8">10 Soal • 60 Menit • Level Olimpiade Nasional</small>
+          </div>
+          <div class="simulasi-timer"><i class="fas fa-clock"></i> 60:00</div>
+        </div>
+        <div class="simulasi-body">
+          <div class="simulasi-question">
+            <p><strong>Soal 1.</strong> Berapakah jumlah semua bilangan bulat positif $n$ sehingga $n^2 - 19n + 99$ adalah kuadrat sempurna?</p>
+            <div class="simulasi-options">
+              <div class="simulasi-option"><span class="opt-letter">A</span> 1</div>
+              <div class="simulasi-option selected"><span class="opt-letter">B</span> 2</div>
+              <div class="simulasi-option"><span class="opt-letter">C</span> 3</div>
+              <div class="simulasi-option"><span class="opt-letter">D</span> 4</div>
+              <div class="simulasi-option"><span class="opt-letter">E</span> 5</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-col gap-20">
+        <div class="card">
+          <div class="card-icon gold"><i class="fas fa-stopwatch"></i></div>
+          <h4>Timer Real-time</h4>
+          <p class="card-desc">Pengatur waktu sesungguhnya seperti OSN. Latih kecepatan dan akurasi menjawab.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon"><i class="fas fa-random"></i></div>
+          <h4>Random Soal</h4>
+          <p class="card-desc">Urutan soal diacak setiap kali simulasi. Anti-kecurangan dan melatih adaptasi.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon success"><i class="fas fa-award"></i></div>
+          <h4>Auto Scoring & Sertifikat</h4>
+          <p class="card-desc">Penilaian otomatis langsung setelah selesai. Dapatkan sertifikat digital untuk setiap simulasi.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top: 40px;">
+      <button class="btn btn-gold btn-lg" onclick="startCBT()">
+        <i class="fas fa-play"></i> Mulai Simulasi Sekarang
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     ROADMAP SECTION
+     ============================================ -->
+<section class="roadmap-section" id="roadmap">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow"><span class="dot"></span> Roadmap Belajar</span>
+      <h2>Pilih <span class="gradient-text">Jalur Belajar</span> Kamu</h2>
+      <p>Tiga mode belajar terstruktur dari intensif 3 bulan hingga elite 12 bulan. Disesuaikan dengan target dan waktu kamu.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <div class="roadmap-card">
+        <div class="roadmap-duration"><i class="fas fa-bolt"></i> 3 Bulan</div>
+        <h4>Intensif</h4>
+        <p class="desc">Program crash course untuk yang sudah memiliki dasar. Fokus pada latihan soal dan strategi.</p>
+        <ul class="roadmap-features">
+          <li><i class="fas fa-check"></i> 50+ Modul intensif</li>
+          <li><i class="fas fa-check"></i> 10 Simulasi CBT</li>
+          <li><i class="fas fa-check"></i> Bank soal level Nasional</li>
+          <li><i class="fas fa-check"></i> Konsultasi mentor 1x/minggu</li>
+          <li><i class="fas fa-check"></i> Analisis kelemahan</li>
+        </ul>
+        <button class="btn btn-ghost" style="width:100%" onclick="showToast('Mode Intensif','Silakan login untuk mendaftar','info')">
+          <i class="fas fa-arrow-right"></i> Pilih Intensif
+        </button>
+      </div>
+
+      <div class="roadmap-card featured">
+        <div class="roadmap-badge">Populer</div>
+        <div class="roadmap-duration"><i class="fas fa-fire"></i> 6 Bulan</div>
+        <h4>Kompetitif</h4>
+        <p class="desc">Program seimbang antara pemahaman konsep dan latihan soal. Ideal untuk persiapan OSN tingkat provinsi.</p>
+        <ul class="roadmap-features">
+          <li><i class="fas fa-check"></i> 120+ Modul lengkap</li>
+          <li><i class="fas fa-check"></i> 30 Simulasi CBT</li>
+          <li><i class="fas fa-check"></i> Bank soal 15.000+</li>
+          <li><i class="fas fa-check"></i> Konsultasi mentor 3x/minggu</li>
+          <li><i class="fas fa-check"></i> Video pembahasan eksklusif</li>
+          <li><i class="fas fa-check"></i> Study group privat</li>
+        </ul>
+        <button class="btn btn-gold" style="width:100%" onclick="showToast('Mode Kompetitif','Silakan login untuk mendaftar','success')">
+          <i class="fas fa-arrow-right"></i> Pilih Kompetitif
+        </button>
+      </div>
+
+      <div class="roadmap-card">
+        <div class="roadmap-duration"><i class="fas fa-crown"></i> 12 Bulan</div>
+        <h4>Elite Olimpiade</h4>
+        <p class="desc">Program premium jangka panjang. Dari dasar hingga level internasional. Untuk kandidat pelatnas.</p>
+        <ul class="roadmap-features">
+          <li><i class="fas fa-check"></i> 250+ Modul mendalam</li>
+          <li><i class="fas fa-check"></i> 100 Simulasi CBT</li>
+          <li><i class="fas fa-check"></i> Bank soal 20.000+</li>
+          <li><i class="fas fa-check"></i> Mentor unlimited</li>
+          <li><i class="fas fa-check"></i> Soal International Olympiad</li>
+          <li><i class="fas fa-check"></i> Pelatnas camp preview</li>
+        </ul>
+        <button class="btn btn-ghost" style="width:100%" onclick="showToast('Mode Elite','Silakan login untuk mendaftar','info')">
+          <i class="fas fa-arrow-right"></i> Pilih Elite
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     TARGET NILAI SECTION
+     ============================================ -->
+<section class="target-section" id="target">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow gold"><span class="dot"></span> Target Nilai</span>
+      <h2>Indikator <span class="gradient-text-gold">Pencapaian</span> per Jenjang</h2>
+      <p>Tetapkan target berdasarkan jenjang. Raih level tertinggi untuk menjadi kandidat pelatnas.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <div class="target-card jenjang-sd">
+        <h4><i class="fas fa-child" style="color: var(--cyan)"></i> Jenjang SD</h4>
+        <ul class="target-list">
+          <li><span class="target-label">Dasar</span><span class="target-value">60</span></li>
+          <li><span class="target-label">Berkembang</span><span class="target-value">75</span></li>
+          <li><span class="target-label">Kompetitif</span><span class="target-value kompetitif">85</span></li>
+          <li><span class="target-label">Kandidat Provinsi</span><span class="target-value nasional">90+</span></li>
+          <li><span class="target-label">Kandidat Nasional</span><span class="target-value elite">95+</span></li>
+        </ul>
+      </div>
+
+      <div class="target-card jenjang-smp">
+        <h4><i class="fas fa-user-graduate" style="color: var(--purple)"></i> Jenjang SMP</h4>
+        <ul class="target-list">
+          <li><span class="target-label">Dasar</span><span class="target-value">65</span></li>
+          <li><span class="target-label">Kompetitif</span><span class="target-value kompetitif">80</span></li>
+          <li><span class="target-label">Kandidat Nasional</span><span class="target-value nasional">90+</span></li>
+          <li><span class="target-label">Target Internasional</span><span class="target-value elite">95+</span></li>
+        </ul>
+      </div>
+
+      <div class="target-card jenjang-sma">
+        <h4><i class="fas fa-brain" style="color: var(--gold)"></i> Jenjang SMA</h4>
+        <ul class="target-list">
+          <li><span class="target-label">Dasar</span><span class="target-value">70</span></li>
+          <li><span class="target-label">Kompetitif</span><span class="target-value kompetitif">85</span></li>
+          <li><span class="target-label">Kandidat Nasional</span><span class="target-value nasional">92+</span></li>
+          <li><span class="target-label">Kandidat Pelatnas</span><span class="target-value elite">96+</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="target-disclaimer">
+      <i class="fas fa-info-circle"></i>
+      <span>Indikator ini merupakan target internal platform SIAP OLIMPIADE 2026 dan <strong>bukan standar resmi</strong> dari penyelenggara olimpiade. Nilai sesungguhnya bergantung pada kebijakan Puspresnas dan BPTI tahun bersangkutan.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     BUKU REKOMENDASI SECTION
+     ============================================ -->
+<section class="buku-section" id="buku">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow"><span class="dot"></span> Referensi Buku</span>
+      <h2>Buku Rekomendasi <span class="gradient-text">Olimpiade</span></h2>
+      <p>Koleksi buku referensi terbaik untuk persiapan olimpiade, dari jenjang SD hingga internasional.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <div>
+        <h4 style="margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+          <i class="fas fa-child" style="color: var(--cyan)"></i> SD
+        </h4>
+        <div class="flex-col gap-12">
+          <div class="book-card">
+            <div class="book-cover c1">Math Olympiad SD</div>
+            <div class="book-info">
+              <h5>Matematika Olimpiade SD</h5>
+              <p>Panduan lengkap soal OSN SD</p>
+              <span class="book-tag">Matematika</span>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover c4">IPA SD</div>
+            <div class="book-info">
+              <h5>IPA Olimpiade SD</h5>
+              <p>Sains dasar untuk OSN jenjang SD</p>
+              <span class="book-tag">IPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+          <i class="fas fa-user-graduate" style="color: var(--purple)"></i> SMP
+        </h4>
+        <div class="flex-col gap-12">
+          <div class="book-card">
+            <div class="book-cover c2">JOM</div>
+            <div class="book-info">
+              <h5>Junior Olympiad Mathematics</h5>
+              <p>Konsep & latihan IMO junior</p>
+              <span class="book-tag">Matematika</span>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover c5">Science Guide</div>
+            <div class="book-info">
+              <h5>Science Olympiad Guide</h5>
+              <p>Fisika, Kimia, Biologi SMP</p>
+              <span class="book-tag">IPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h4 style="margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+          <i class="fas fa-brain" style="color: var(--gold)"></i> SMA
+        </h4>
+        <div class="flex-col gap-12">
+          <div class="book-card">
+            <div class="book-cover c1">Halliday</div>
+            <div class="book-info">
+              <h5>Halliday Resnick</h5>
+              <p>Fisika dasar universitas</p>
+              <span class="book-tag">Fisika</span>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover c4">Campbell</div>
+            <div class="book-info">
+              <h5>Campbell Biology</h5>
+              <p>Referensi biologi lengkap</p>
+              <span class="book-tag">Biologi</span>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover c3">Atkins</div>
+            <div class="book-info">
+              <h5>Atkins Chemistry</h5>
+              <p>Kimia fisik & organik</p>
+              <span class="book-tag">Kimia</span>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover c2">AoPS</div>
+            <div class="book-info">
+              <h5>Art of Problem Solving</h5>
+              <p>Matematika olimpiade tingkat lanjut</p>
+              <span class="book-tag">Matematika</span>
+            </div>
+          </div>
+          <div class="book-card">
+            <div class="book-cover c5">Olympiad Problems</div>
+            <div class="book-info">
+              <h5>Olympiad Problem Collections</h5>
+              <p>Kumpulan soal olimpiade internasional</p>
+              <span class="book-tag">Koleksi Soal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     DASHBOARD PREVIEW SECTION
+     ============================================ -->
+<section class="dashboard-section" id="dashboard">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow"><span class="dot"></span> Dashboard</span>
+      <h2>Dashboard <span class="gradient-text">Siswa & Guru</span></h2>
+      <p>Pantau perkembangan belajar, target medali, dan kelola kelas dengan dashboard yang powerful.</p>
+    </div>
+
+    <div class="dashboard-preview">
+      <!-- Dashboard Siswa -->
+      <div class="dashboard-card">
+        <div class="dashboard-card-header">
+          <h4><i class="fas fa-user-graduate" style="color: var(--blue-bright)"></i> Dashboard Siswa</h4>
+          <span class="tag tag-blue">Siswa</span>
+        </div>
+        <div class="dashboard-card-body">
+          <div style="display:flex; align-items:center; gap:16px; margin-bottom:24px;">
+            <div style="width:56px; height:56px; border-radius:14px; background: var(--gradient-blue); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:1.2rem;">AR</div>
+            <div>
+              <h5 style="margin:0;">Ahmad Raditya</h5>
+              <p style="margin:0; font-size:0.82rem;">SMA Negeri 1 Jakarta • SMA • Level 7</p>
+            </div>
+          </div>
+
+          <div class="grid grid-2 gap-12" style="margin-bottom:20px;">
+            <div class="stat-mini">
+              <div class="stat-mini-value">2.450</div>
+              <div class="stat-mini-label">XP Points</div>
+            </div>
+            <div class="stat-mini">
+              <div class="stat-mini-value">Rank #12</div>
+              <div class="stat-mini-label">Nasional</div>
+            </div>
+          </div>
+
+          <h5 style="margin-bottom:12px; font-size:0.9rem;">Progress Belajar</h5>
+          <div class="progress-item">
+            <div class="progress-label"><span>Matematika</span><span>78%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:78%"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Fisika</span><span>65%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Kimia</span><span>92%</span></div>
+            <div class="progress-bar"><div class="progress-fill gold" style="width:92%"></div></div>
+          </div>
+
+          <h5 style="margin:20px 0 12px; font-size:0.9rem;">Target Medali</h5>
+          <div class="medal-grid">
+            <div class="medal-item achieved"><i class="fas fa-medal"></i><span>Bronze</span></div>
+            <div class="medal-item achieved"><i class="fas fa-medal"></i><span>Silver</span></div>
+            <div class="medal-item"><i class="fas fa-medal"></i><span>Gold</span></div>
+            <div class="medal-item"><i class="fas fa-crown"></i><span>Pelatnas</span></div>
+          </div>
+
+          <button class="btn btn-soft" style="width:100%; margin-top:16px;" onclick="showToast('Dashboard Siswa','Login untuk akses dashboard penuh','info')">
+            <i class="fas fa-arrow-right"></i> Buka Dashboard Siswa
+          </button>
+        </div>
+      </div>
+
+      <!-- Dashboard Guru -->
+      <div class="dashboard-card">
+        <div class="dashboard-card-header">
+          <h4><i class="fas fa-chalkboard-teacher" style="color: var(--gold)"></i> Dashboard Guru</h4>
+          <span class="tag tag-gold">Guru</span>
+        </div>
+        <div class="dashboard-card-body">
+          <div style="display:flex; align-items:center; gap:16px; margin-bottom:24px;">
+            <div style="width:56px; height:56px; border-radius:14px; background: var(--gradient-gold); display:flex; align-items:center; justify-content:center; color:#0a1530; font-weight:700; font-size:1.2rem;">SW</div>
+            <div>
+              <h5 style="margin:0;">Dr. Siti Wahyuni, M.Pd</h5>
+              <p style="margin:0; font-size:0.82rem;">Mentor Fisika • 8 Tahun Pengalaman</p>
+            </div>
+          </div>
+
+          <div class="grid grid-2 gap-12" style="margin-bottom:20px;">
+            <div class="stat-mini">
+              <div class="stat-mini-value">42</div>
+              <div class="stat-mini-label">Total Siswa</div>
+            </div>
+            <div class="stat-mini">
+              <div class="stat-mini-value">3</div>
+              <div class="stat-mini-label">Kelas Aktif</div>
+            </div>
+          </div>
+
+          <h5 style="margin-bottom:12px; font-size:0.9rem;">Monitoring Nilai Siswa</h5>
+          <div class="progress-item">
+            <div class="progress-label"><span>Rata-rata Kelas A</span><span>85.4</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:85%"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Rata-rata Kelas B</span><span>78.2</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:78%"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Rata-rata Kelas C</span><span>91.7</span></div>
+            <div class="progress-bar"><div class="progress-fill gold" style="width:92%"></div></div>
+          </div>
+
+          <h5 style="margin:20px 0 12px; font-size:0.9rem;">Aksi Cepat</h5>
+          <div class="grid grid-2 gap-12">
+            <button class="btn btn-soft btn-sm" onclick="showToast('Kelola Siswa','Login sebagai guru untuk akses','info')"><i class="fas fa-users"></i> Kelola Siswa</button>
+            <button class="btn btn-soft btn-sm" onclick="showToast('Cetak Laporan','Login sebagai guru untuk akses','info')"><i class="fas fa-print"></i> Cetak Laporan</button>
+          </div>
+
+          <button class="btn btn-gold" style="width:100%; margin-top:16px;" onclick="showToast('Dashboard Guru','Login untuk akses dashboard penuh','success')">
+            <i class="fas fa-arrow-right"></i> Buka Dashboard Guru
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     AI TUTOR SECTION
+     ============================================ -->
+<section class="ai-tutor-section" id="ai-tutor">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow"><span class="dot"></span> AI Tutor 2026</span>
+      <h2>Belajar Bareng <span class="gradient-text">AI Tutor</span> Cerdas</h2>
+      <p>Tanya jawab 24/7, pembahasan soal interaktif, analisis kesalahan, dan rekomendasi materi personal.</p>
+    </div>
+
+    <div class="ai-tutor-card">
+      <div class="ai-tutor-header">
+        <div class="ai-tutor-badge">
+          <i class="fas fa-robot"></i> AI Tutor 2026
+        </div>
+        <h3>Halo, saya AI Tutor Olimpiade!</h3>
+        <p>Tanyakan apapun seputar olimpiade. Saya siap membantu kapan saja.</p>
+      </div>
+      <div class="ai-tutor-body">
+        <div class="ai-chat-box" id="aiChatBox">
+          <div class="ai-message bot">
+            <div class="ai-message-bubble">
+              Halo! Saya AI Tutor SIAP OLIMPIADE 2026. Saya bisa membantu kamu dengan:
+              <br>• Pembahasan soal olimpiade
+              <br>• Penjelasan konsep sulit
+              <br>• Analisis kesalahan jawaban
+              <br>• Rekomendasi materi belajar
+              <br><br>Apa yang ingin kamu pelajari hari ini?
+            </div>
+          </div>
+        </div>
+        <div class="ai-input-group">
+          <input type="text" class="ai-input" id="aiInput" placeholder="Ketik pertanyaan kamu..." onkeypress="if(event.key==='Enter') sendAIMessage()">
+          <button class="btn btn-primary" onclick="sendAIMessage()"><i class="fas fa-paper-plane"></i></button>
+        </div>
+
+        <div class="ai-features">
+          <div class="ai-feature" onclick="setAIQuestion('Jelaskan konsep teori bilangan dasar')">
+            <i class="fas fa-comments"></i>
+            <p>Tanya Jawab</p>
+          </div>
+          <div class="ai-feature" onclick="setAIQuestion('Bahas soal: Tentukan sisa pembagian 7^100 oleh 11')">
+            <i class="fas fa-calculator"></i>
+            <p>Pembahasan Soal</p>
+          </div>
+          <div class="ai-feature" onclick="setAIQuestion('Analisis kesalahan jawaban saya')">
+            <i class="fas fa-magnifying-glass"></i>
+            <p>Analisis Kesalahan</p>
+          </div>
+          <div class="ai-feature" onclick="setAIQuestion('Rekomendasikan materi untuk persiapan OSN Fisika SMA')">
+            <i class="fas fa-lightbulb"></i>
+            <p>Rekomendasi Materi</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     GAMIFIKASI SECTION
+     ============================================ -->
+<section class="gamifikasi-section" id="gamifikasi">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow gold"><span class="dot"></span> Gamifikasi</span>
+      <h2>Belajar Jadi <span class="gradient-text-gold">Seru & Adiktif</span></h2>
+      <p>Kumpulkan XP, Coin, Badge, dan naiki ranking nasional. Belajar olimpiade tak pernah sebanyak ini.</p>
+    </div>
+
+    <div class="gamifikasi-grid">
+      <div class="gamifikasi-card">
+        <div class="gamifikasi-icon" style="background: var(--gold-soft); color: var(--gold);"><i class="fas fa-bolt"></i></div>
+        <h4>XP Points</h4>
+        <p>Poin pengalaman setiap aktivitas</p>
+        <div class="xp-bar"><div class="xp-fill" style="width:68%"></div></div>
+        <small style="color: var(--text-muted)">2.450 / 3.600 XP</small>
+      </div>
+
+      <div class="gamifikasi-card">
+        <div class="gamifikasi-icon" style="background: var(--gold-soft); color: var(--gold);"><i class="fas fa-coins"></i></div>
+        <h4>Coins</h4>
+        <p>Tukarkan dengan reward eksklusif</p>
+        <div style="font-family: var(--font-display); font-size:1.5rem; font-weight:800; color: var(--gold); margin-top:8px;">1.250</div>
+      </div>
+
+      <div class="gamifikasi-card">
+        <div class="gamifikasi-icon" style="background: var(--blue-soft); color: var(--blue-bright);"><i class="fas fa-medal"></i></div>
+        <h4>Badges</h4>
+        <p>Koleksi prestasi unik</p>
+        <div class="badge-grid">
+          <div class="badge-item unlocked"><i class="fas fa-fire"></i></div>
+          <div class="badge-item unlocked"><i class="fas fa-rocket"></i></div>
+          <div class="badge-item unlocked"><i class="fas fa-star"></i></div>
+          <div class="badge-item"><i class="fas fa-crown"></i></div>
+        </div>
+      </div>
+
+      <div class="gamifikasi-card">
+        <div class="gamifikasi-icon" style="background: rgba(0,200,150,0.12); color: var(--success);"><i class="fas fa-trophy"></i></div>
+        <h4>Achievement</h4>
+        <p>Penaklukan tantangan spesial</p>
+        <div style="font-family: var(--font-display); font-size:1.5rem; font-weight:800; color: var(--success); margin-top:8px;">18 / 50</div>
+      </div>
+
+      <div class="gamifikasi-card">
+        <div class="gamifikasi-icon" style="background: rgba(124,92,255,0.12); color: var(--purple);"><i class="fas fa-ranking-star"></i></div>
+        <h4>Ranking Nasional</h4>
+        <p>Posisi di antara semua siswa</p>
+        <div style="font-family: var(--font-display); font-size:1.5rem; font-weight:800; color: var(--purple); margin-top:8px;">#12</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     RANKING SECTION
+     ============================================ -->
+<section class="ranking-section" id="ranking">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow"><span class="dot"></span> Ranking Nasional</span>
+      <h2>Papan Peringkat <span class="gradient-text">Siswa Terbaik</span></h2>
+      <p>Ranking nasional diperbarui real-time berdasarkan XP, nilai simulasi, dan aktivitas belajar.</p>
+    </div>
+
+    <div class="ranking-table">
+      <div class="ranking-row header">
+        <div>Rank</div>
+        <div>Siswa</div>
+        <div>Jenjang</div>
+        <div>XP / Skor</div>
+        <div>Medali</div>
+      </div>
+      <div class="ranking-row">
+        <div class="rank-position top-1">1</div>
+        <div class="rank-user">
+          <div class="rank-avatar" style="background: var(--gradient-gold)">RA</div>
+          <div>
+            <div class="rank-name">Rangga Aditya</div>
+            <div class="rank-school">SMA Negeri 8 Jakarta</div>
+          </div>
+        </div>
+        <div><span class="tag tag-gold">SMA</span></div>
+        <div class="rank-score">9.820</div>
+        <div class="rank-medal">🥇</div>
+      </div>
+      <div class="ranking-row">
+        <div class="rank-position top-2">2</div>
+        <div class="rank-user">
+          <div class="rank-avatar" style="background: linear-gradient(135deg, #c0c5ce, #e8ebf0); color:#0a1530;">PS</div>
+          <div>
+            <div class="rank-name">Putri Salsabila</div>
+            <div class="rank-school">SMA Negeri 5 Surabaya</div>
+          </div>
+        </div>
+        <div><span class="tag tag-gold">SMA</span></div>
+        <div class="rank-score">9.640</div>
+        <div class="rank-medal">🥈</div>
+      </div>
+      <div class="ranking-row">
+        <div class="rank-position top-3">3</div>
+        <div class="rank-user">
+          <div class="rank-avatar" style="background: linear-gradient(135deg, #cd7f32, #e6a35c);">MK</div>
+          <div>
+            <div class="rank-name">Muhammad Kenzie</div>
+            <div class="rank-school">SMP Negeri 1 Bandung</div>
+          </div>
+        </div>
+        <div><span class="tag tag-purple">SMP</span></div>
+        <div class="rank-score">9.210</div>
+        <div class="rank-medal">🥉</div>
+      </div>
+      <div class="ranking-row">
+        <div class="rank-position">4</div>
+        <div class="rank-user">
+          <div class="rank-avatar" style="background: var(--gradient-blue)">AL</div>
+          <div>
+            <div class="rank-name">Aisyah Lestari</div>
+            <div class="rank-school">SMA Negeri 2 Yogyakarta</div>
+          </div>
+        </div>
+        <div><span class="tag tag-gold">SMA</span></div>
+        <div class="rank-score">8.950</div>
+        <div class="rank-medal">—</div>
+      </div>
+      <div class="ranking-row">
+        <div class="rank-position">5</div>
+        <div class="rank-user">
+          <div class="rank-avatar" style="background: var(--gradient-blue)">DF</div>
+          <div>
+            <div class="rank-name">Dimas Fajar</div>
+            <div class="rank-school">SMA Negeri 1 Malang</div>
+          </div>
+        </div>
+        <div><span class="tag tag-gold">SMA</span></div>
+        <div class="rank-score">8.720</div>
+        <div class="rank-medal">—</div>
+      </div>
+      <div class="ranking-row">
+        <div class="rank-position">6</div>
+        <div class="rank-user">
+          <div class="rank-avatar" style="background: var(--gradient-blue)">NA</div>
+          <div>
+            <div class="rank-name">Nadia Anindya</div>
+            <div class="rank-school">SMP Negeri 3 Semarang</div>
+          </div>
+        </div>
+        <div><span class="tag tag-purple">SMP</span></div>
+        <div class="rank-score">8.580</div>
+        <div class="rank-medal">—</div>
+      </div>
+      <div class="ranking-row">
+        <div class="rank-position">7</div>
+        <div class="rank-user">
+          <div class="rank-avatar" style="background: var(--gradient-blue)">BP</div>
+          <div>
+            <div class="rank-name">Bagas Pratama</div>
+            <div class="rank-school">SD Negeri 1 Denpasar</div>
+          </div>
+        </div>
+        <div><span class="tag tag-blue">SD</span></div>
+        <div class="rank-score">8.320</div>
+        <div class="rank-medal">—</div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top: 24px;">
+      <button class="btn btn-ghost" onclick="showToast('Ranking Lengkap','Lihat semua 50.000+ siswa di dashboard','info')">
+      <i class="fas fa-arrow-down"></i> Lihat Ranking Lengkap
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark"><i class="fas fa-medal"></i></div>
+          <div class="logo-text">
+            <span>SIAP OLIMPIADE</span>
+            <small>EDISI 2026</small>
+          </div>
+        </div>
+        <p>Platform persiapan olimpiade SD, SMP, SMA terlengkap di Indonesia. Belajar terstruktur dari dasar hingga tingkat nasional.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <ul>
+          <li><a href="#materi">Materi SD</a></li>
+          <li><a href="#materi">Materi SMP</a></li>
+          <li><a href="#materi">Materi SMA</a></li>
+          <li><a href="#bank-soal">Bank Soal</a></li>
+          <li><a href="#simulasi">Simulasi CBT</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Fitur</h5>
+        <ul>
+          <li><a href="#ranking">Ranking</a></li>
+          <li><a href="#roadmap">Roadmap Belajar</a></li>
+          <li><a href="#target">Target Nilai</a></li>
+          <li><a href="#ai-tutor">AI Tutor</a></li>
+          <li><a href="#dashboard">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Lainnya</h5>
+        <ul>
+          <li><a href="#buku">Buku Referensi</a></li>
+          <li><a href="#" onclick="showToast('Jadwal Olimpiade','Jadwal OSN 2026 akan diumumkan oleh Puspresnas','info')">Jadwal Olimpiade</a></li>
+          <li><a href="#" onclick="showToast('Artikel','Kategori artikel akan segera tersedia','info')">Artikel</a></li>
+          <li><a href="#" onclick="showToast('Komunitas','Bergabung dengan komunitas olimpiade','info')">Komunitas</a></li>
+          <li><a href="#" onclick="showToast('Bantuan','Hubungi tim support kami','info')">Bantuan</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 SIAP OLIMPIADE. Semua hak dilindungi. Dibuat dengan ❤️ untuk siswa Indonesia.</div>
+      <div>Mengacu silabus Puspresnas & BPTI • Bukan situs resmi penyelenggara</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================
+     MODAL: LOGIN
+     ============================================ -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3><i class="fas fa-sign-in-alt" style="color: var(--blue-bright)"></i> Masuk Akun</h3>
+      <button class="modal-close" onclick="closeModal('loginModal')"><i class="fas fa-times"></i></button>
+    </div>
+    <form onsubmit="handleLogin(event)">
+      <div class="form-group">
+        <label class="form-label">Email atau Username <span class="req">*</span></label>
+        <input type="text" class="form-input" required placeholder="nama@email.com">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password <span class="req">*</span></label>
+        <input type="password" class="form-input" required placeholder="••••••••">
+      </div>
+      <div class="flex-between" style="margin-bottom: 20px; font-size: 0.85rem;">
+        <label style="display:flex; align-items:center; gap:6px; cursor:pointer;">
+          <input type="checkbox"> Ingat saya
+        </label>
+        <a href="#" style="color: var(--blue-bright)">Lupa password?</a>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%"><i class="fas fa-sign-in-alt"></i> Masuk</button>
+      <p style="text-align:center; margin-top:16px; font-size:0.85rem;">
+        Belum punya akun? <a href="#" style="color: var(--blue-bright)" onclick="closeModal('loginModal'); showToast('Pendaftaran','Fitur registrasi akan tersedia segera','info')">Daftar</a>
+      </p>
+    </form>
+  </div>
+</div>
+
+<!-- ============================================
+     MODAL: BANK SOAL
+     ============================================ -->
+<div class="modal-overlay" id="bankSoalModal">
+  <div class="modal modal-large">
+    <div class="modal-header">
+      <h3><i class="fas fa-database" style="color: var(--gold)"></i> Bank Soal Olimpiade</h3>
+      <button class="modal-close" onclick="closeModal('bankSoalModal')"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label">Jenjang</label>
+        <select class="form-select" id="soalJenjang">
+          <option value="">Semua</option>
+          <option value="SD">SD</option>
+          <option value="SMP">SMP</option>
+          <option value="SMA">SMA</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Level</label>
+        <select class="form-select" id="soalLevel">
+          <option value="">Semua</option>
+          <option>Mudah</option>
+          <option>Sedang</option>
+          <option>Sulit</option>
+          <option>Olimpiade Nasional</option>
+          <option>Olimpiade Internasional</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Mata Pelajaran</label>
+      <select class="form-select" id="soalMapel">
+        <option value="">Semua Mapel</option>
+        <option>Matematika</option><option>Fisika</option><option>Kimia</option>
+        <option>Biologi</option><option>Informatika</option><option>Astronomi</option>
+        <option>Geografi</option><option>Kebumian</option><option>Ekonomi</option><option>IPA</option><option>IPS</option>
+      </select>
+    </div>
+    <button class="btn btn-primary" style="width:100%; margin-bottom:20px;" onclick="searchSoal()">
+      <i class="fas fa-search"></i> Cari Soal
+    </button>
+    <div id="soalResults" style="max-height:400px; overflow-y:auto;">
+      <div class="empty-state">
+        <i class="fas fa-search"></i>
+        <h4>Pilih filter lalu klik Cari Soal</h4>
+        <p>Database berisi 20.000+ soal olimpiade</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================
+     MODAL: SUBJECT DETAIL
+     ============================================ -->
+<div class="modal-overlay" id="subjectModal">
+  <div class="modal modal-large">
+    <div class="modal-header">
+      <h3 id="subjectModalTitle"><i class="fas fa-book-open"></i> Detail Materi</h3>
+      <button class="modal-close" onclick="closeModal('subjectModal')"><i class="fas fa-times"></i></button>
+    </div>
+    <div id="subjectModalBody"></div>
+  </div>
+</div>
+
+<!-- ============================================
+     MODAL: ADMIN LOGIN
+     ============================================ -->
+<div class="modal-overlay" id="adminLoginModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3><i class="fas fa-shield-halved" style="color: var(--danger)"></i> Akses Super Admin</h3>
+      <button class="modal-close" onclick="closeModal('adminLoginModal')"><i class="fas fa-times"></i></button>
+    </div>
+    <div style="text-align:center; margin-bottom:24px;">
+      <div style="width:80px; height:80px; border-radius:20px; background: var(--gradient-1); display:flex; align-items:center; justify-content:center; color:var(--gold); font-size:2rem; margin:0 auto 16px;">
+        <i class="fas fa-lock"></i>
+      </div>
+      <p style="font-size:0.9rem;">Masukkan password super admin untuk mengakses panel CRUD lengkap.</p>
+    </div>
+    <form onsubmit="handleAdminLogin(event)">
+      <div class="form-group">
+        <label class="form-label">Password Admin <span class="req">*</span></label>
+        <input type="password" class="form-input" id="adminPassword" required placeholder="••••••" minlength="6">
+        <div class="form-hint">Password awal: <span class="kbd">880088</span></div>
+      </div>
+      <button type="submit" class="btn btn-danger" style="width:100%"><i class="fas fa-unlock"></i> Buka Panel Admin</button>
+    </form>
+  </div>
+</div>
+
+<!-- ============================================
+     ADMIN PANEL
+     ============================================ -->
+<div class="modal-overlay" id="adminPanelModal">
+  <div class="modal modal-large" style="max-width: 1200px;">
+    <div class="modal-header">
+      <h3><i class="fas fa-shield-halved" style="color: var(--gold)"></i> Super Admin Panel</h3>
+      <button class="modal-close" onclick="closeModal('adminPanelModal')"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-card-icon" style="background: var(--blue-soft); color: var(--blue-bright);"><i class="fas fa-book"></i></div>
+        <div class="stat-card-info"><h4 id="adminStatMateri">0</h4><p>Materi</p></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-icon" style="background: var(--gold-soft); color: var(--gold);"><i class="fas fa-question-circle"></i></div>
+        <div class="stat-card-info"><h4 id="adminStatSoal">0</h4><p>Soal</p></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-icon" style="background: rgba(124,92,255,0.12); color: var(--purple);"><i class="fas fa-book-bookmark"></i></div>
+        <div class="stat-card-info"><h4 id="adminStatBuku">0</h4><p>Buku</p></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-icon" style="background: rgba(0,200,150,0.12); color: var(--success);"><i class="fas fa-users"></i></div>
+        <div class="stat-card-info"><h4 id="adminStatSiswa">0</h4><p>Siswa</p></div>
+      </div>
+    </div>
+
+    <div class="admin-tabs">
+      <button class="admin-tab active" data-admin-tab="materi"><i class="fas fa-book"></i> Materi</button>
+      <button class="admin-tab" data-admin-tab="soal"><i class="fas fa-question"></i> Soal</button>
+      <button class="admin-tab" data-admin-tab="buku"><i class="fas fa-book-bookmark"></i> Buku</button>
+      <button class="admin-tab" data-admin-tab="guru"><i class="fas fa-chalkboard-teacher"></i> Guru</button>
+      <button class="admin-tab" data-admin-tab="siswa"><i class="fas fa-user-graduate"></i> Siswa</button>
+      <button class="admin-tab" data-admin-tab="jadwal"><i class="fas fa-calendar"></i> Jadwal</button>
+      <button class="admin-tab" data-admin-tab="artikel"><i class="fas fa-newspaper"></i> Artikel</button>
+      <button class="admin-tab" data-admin-tab="banner"><i class="fas fa-image"></i> Banner</button>
+    </div>
+
+    <div class="admin-panel-content">
+      <div class="admin-toolbar">
+        <div class="admin-search">
+          <i class="fas fa-search"></i>
+          <input type="text" id="adminSearch" placeholder="Cari..." oninput="renderAdminTable()">
+        </div>
+        <div class="flex gap-8">
+          <button class="btn btn-soft btn-sm" onclick="exportData()"><i class="fas fa-download"></i> Export</button>
+          <button class="btn btn-soft btn-sm" onclick="importExcel()"><i class="fas fa-file-excel"></i> Import Excel</button>
+          <button class="btn btn-primary btn-sm" onclick="openCreateModal()"><i class="fas fa-plus"></i> Tambah</button>
+        </div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="admin-table" id="adminTable">
+          <thead><tr id="adminTableHead"></tr></thead>
+          <tbody id="adminTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================
+     MODAL: CRUD FORM
+     ============================================ -->
+<div class="modal-overlay" id="crudModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 id="crudModalTitle"><i class="fas fa-plus"></i> Tambah Data</h3>
+      <button class="modal-close" onclick="closeModal('crudModal')"><i class="fas fa-times"></i></button>
+    </div>
+    <form onsubmit="handleCRUDSubmit(event)" id="crudForm">
+      <div id="crudFormFields"></div>
+      <div class="flex gap-12" style="margin-top:24px;">
+        <button type="button" class="btn btn-ghost" style="flex:1" onclick="closeModal('crudModal')">Batal</button>
+        <button type="submit" class="btn btn-primary" style="flex:1"><i class="fas fa-save"></i> Simpan</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ============================================
+     CBT OVERLAY (SIMULASI)
+     ============================================ -->
+<div class="cbt-overlay" id="cbtOverlay">
+  <div class="cbt-topbar">
+    <div class="flex-center gap-16">
+      <button class="btn btn-ghost btn-sm" onclick="exitCBT()"><i class="fas fa-times"></i> Keluar</button>
+      <div>
+        <h4 style="margin:0; font-size:0.95rem;" id="cbtTitle">Simulasi OSN</h4>
+        <small style="color: var(--text-muted);" id="cbtSubtitle">10 Soal • 30 Menit</small>
+      </div>
+    </div>
+    <div class="cbt-timer" id="cbtTimer"><i class="fas fa-clock"></i> 30:00</div>
+  </div>
+  <div class="cbt-body" id="cbtBody">
+    <!-- Konten CBT di-render oleh JS -->
+  </div>
+</div>
+
+<!-- ============================================
+     TOAST CONTAINER
+     ============================================ -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ============================================
+     JAVASCRIPT
+     ============================================ -->
+<script>
+/* ============================================
+   SECURITY & UTILITIES
+   ============================================ */
+// Anti XSS: Sanitize input
+function sanitize(str) {
+  if (typeof str !== 'string') return '';
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#x27;')
+    .replace(/\//g, '&#x2F;');
+}
+
+// Anti SQL Injection simulation: detect patterns
+function detectSQLInjection(input) {
+  if (typeof input !== 'string') return false;
+  const patterns = [
+    /(\b(OR|AND|UNION|SELECT|INSERT|UPDATE|DELETE|DROP|CREATE|ALTER)\b.*=.*)/i,
+    /('|\")(;\s*)(OR|AND|UNION|SELECT|INSERT|UPDATE|DELETE|DROP)/i,
+    /(;\s*DROP\s+TABLE)/i,
+    /(--\s)/,
+    /(\/\*|\*\/)/
+  ];
+  return patterns.some(p => p.test(input));
+}
+
+// Password Hash Simulation (NOT for production - demo only)
+function hashPassword(password) {
+  let hash = 0;
+  const salt = 'SIAP_OLIMPIADE_2026_SALT';
+  const str = password + salt;
+  for (let i = 0; i < str.length; i++) {
+    const char = str.charCodeAt(i);
+    hash = ((hash << 5) - hash) + char;
+    hash = hash & hash;
+  }
+  return 'hash_' + Math.abs(hash).toString(16) + '_' + str.length;
+}
+
+// Session Timeout (15 minutes)
+let sessionTimer = null;
+function startSession() {
+  clearTimeout(sessionTimer);
+  sessionTimer = setTimeout(() => {
+    if (localStorage.getItem('siap_session')) {
+      localStorage.removeItem('siap_session');
+      showToast('Session Habis', 'Silakan login kembali', 'warning');
+    }
+  }, 15 * 60 * 1000);
+}
+
+function resetSessionTimer() {
+  if (localStorage.getItem('siap_session')) startSession();
+}
+
+['click', 'keypress', 'mousemove'].forEach(e => {
+  document.addEventListener(e, resetSessionTimer);
+});
+
+/* ============================================
+   LOCALSTORAGE DATABASE (MODULAR)
+   ============================================ */
+const DB = {
+  get(key, defaultValue = []) {
+    try {
+      const data = localStorage.getItem('siap_' + key);
+      return data ? JSON.parse(data) : defaultValue;
+    } catch (e) {
+      console.error('DB get error:', e);
+      return defaultValue;
+    }
+  },
+  set(key, value) {
+    try {
+      localStorage.setItem('siap_' + key, JSON.stringify(value));
+      return true;
+    } catch (e) {
+      console.error('DB set error:', e);
+      return false;
+    }
+  },
+  delete(key) {
+    localStorage.removeItem('siap_' + key);
+  },
+  clearAll() {
+    Object.keys(localStorage).filter(k => k.startsWith('siap_')).forEach(k => localStorage.removeItem(k));
+  }
+};
+
+// Initialize default data
+function initDatabase() {
+  if (!DB.get('materi', null)) {
+    DB.set('materi', [
+      { id: 1, jenjang: 'SD', mapel: 'Matematika', judul: 'Teori Bilangan Dasar', level: 'Olimpiade', durasi: '45 menit' },
+      { id: 2, jenjang: 'SD', mapel: 'IPA', judul: 'Tata Surya', level: 'Mahir', durasi: '40 menit' },
+      { id: 3, jenjang: 'SMP', mapel: 'Matematika', judul: 'Kombinatorika', level: 'Olimpiade', durasi: '60 menit' },
+      { id: 4, jenjang: 'SMP', mapel: 'Informatika', judul: 'Algoritma Pencarian', level: 'Mahir', durasi: '50 menit' },
+      { id: 5, jenjang: 'SMA', mapel: 'Fisika', judul: 'Mekanika Newton', level: 'Menengah', durasi: '55 menit' },
+      { id: 6, jenjang: 'SMA', mapel: 'Kimia', judul: 'Stereoisomer Senyawa Organik', level: 'Olimpiade', durasi: '70 menit' },
+      { id: 7, jenjang: 'SMA', mapel: 'Biologi', judul: 'Genetika Mendel Lanjut', level: 'Olimpiade', durasi: '65 menit' },
+      { id: 8, jenjang: 'SMA', mapel: 'Astronomi', judul: 'Astrofisika Bintang', level: 'Olimpiade', durasi: '60 menit' }
+    ]);
+  }
+  if (!DB.get('soal', null)) {
+    DB.set('soal', [
+      { id: 1, jenjang: 'SD', mapel: 'Matematika', level: 'Mudah', pertanyaan: 'Hasil dari 25 + 17 × 2 adalah...', jawaban: '59' },
+      { id: 2, jenjang: 'SD', mapel: 'IPA', level: 'Sedang', pertanyaan: 'Planet terdekat dengan matahari adalah...', jawaban: 'Merkurius' },
+      { id: 3, jenjang: 'SMP', mapel: 'Matematika', level: 'Sulit', pertanyaan: 'Tentukan FPB dari 144 dan 240...', jawaban: '48' },
+      { id: 4, jenjang: 'SMA', mapel: 'Fisika', level: 'Olimpiade Nasional', pertanyaan: 'Sebuah benda jatuh dari ketinggian 20m. Berapa waktu jatuhnya? (g=10 m/s²)', jawaban: '2 sekon' }
+    ]);
+  }
+  if (!DB.get('buku', null)) {
+    DB.set('buku', [
+      { id: 1, jenjang: 'SD', judul: 'Matematika Olimpiade SD', penulis: 'Tim Puspresnas', kategori: 'Matematika' },
+      { id: 2, jenjang: 'SMP', judul: 'Junior Olympiad Mathematics', penulis: 'AoPS', kategori: 'Matematika' },
+      { id: 3, jenjang: 'SMA', judul: 'Halliday Resnick', penulis: 'Halliday & Resnick', kategori: 'Fisika' },
+      { id: 4, jenjang: 'SMA', judul: 'Campbell Biology', penulis: 'Campbell', kategori: 'Biologi' },
+      { id: 5, jenjang: 'SMA', judul: 'Atkins Physical Chemistry', penulis: 'Atkins', kategori: 'Kimia' }
+    ]);
+  }
+  if (!DB.get('guru', null)) {
+    DB.set('guru', [
+      { id: 1, nama: 'Dr. Siti Wahyuni, M.Pd', mapel: 'Fisika', pengalaman: '8 tahun', siswa: 42 },
+      { id: 2, nama: 'Prof. Budi Santoso, Ph.D', mapel: 'Matematika', pengalaman: '12 tahun', siswa: 58 },
+      { id: 3, nama: 'Dr. Indra Kusuma, M.Si', mapel: 'Kimia', pengalaman: '10 tahun', siswa: 35 }
+    ]);
+  }
+  if (!DB.get('siswa', null)) {
+    DB.set('siswa', [
+      { id: 1, nama: 'Ahmad Raditya', jenjang: 'SMA', sekolah: 'SMA Negeri 1 Jakarta', xp: 2450, rank: 12 },
+      { id: 2, nama: 'Putri Salsabila', jenjang: 'SMA', sekolah: 'SMA Negeri 5 Surabaya', xp: 9640, rank: 2 },
+      { id: 3, nama: 'Muhammad Kenzie', jenjang: 'SMP', sekolah: 'SMP Negeri 1 Bandung', xp: 9210, rank: 3 }
+    ]);
+  }
+  if (!DB.get('jadwal', null)) {
+    DB.set('jadwal', [
+      { id: 1, event: 'OSP Tingkat Provinsi', tanggal: '2026-02-15', jenjang: 'SMA' },
+      { id: 2, event: 'OSN Tingkat Nasional', tanggal: '2026-05-20', jenjang: 'SMA' },
+      { id: 3, event: 'OSN Tingkat Kabupaten', tanggal: '2026-01-10', jenjang: 'SD' }
+    ]);
+  }
+  if (!DB.get('artikel', null)) {
+    DB.set('artikel', [
+      { id: 1, judul: 'Strategi Persiapan OSN 2026', penulis: 'Tim SIAP', kategori: 'Tips', tanggal: '2026-01-05' },
+      { id: 2, judul: 'Mengenal Silabus Baru Informatika', penulis: 'Dr. Siti', kategori: 'Materi', tanggal: '2026-01-08' }
+    ]);
+  }
+  if (!DB.get('banner', null)) {
+    DB.set('banner', [
+      { id: 1, judul: 'Selamat Datang di SIAP OLIMPIADE 2026', url: '#', status: 'Aktif' }
+    ]);
+  }
+}
+
+/* ============================================
+   THEME TOGGLE
+   ============================================ */
+const themeToggle = document.getElementById('themeToggle');
+const themeIcon = document.getElementById('themeIcon');
+
+function setTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  localStorage.setItem('siap_theme', theme);
+  themeIcon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+}
+
+themeToggle.addEventListener('click', () => {
+  const current = document.documentElement.getAttribute('data-theme');
+  setTheme(current === 'dark' ? 'light' : 'dark');
+});
+
+// Load theme
+const savedTheme = localStorage.getItem('siap_theme') || 'dark';
+setTheme(savedTheme);
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+});
+
+// Mobile menu
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+const mobileNav = document.getElementById('mobileNav');
+mobileMenuBtn?.addEventListener('click', () => mobileNav.classList.toggle('open'));
+mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileNav.classList.remove('open')));
+
+// Smooth scroll
+function scrollToSection(selector) {
+  const el = document.querySelector(selector);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', (e) => {
+    const href = link.getAttribute('href');
+    if (href && href.length > 1) {
+      e.preventDefault();
+      const target = document.querySelector(href);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        // Update active nav
+        document.querySelectorAll('.nav-menu a').forEach(a => a.classList.remove('active'));
+        const navLink = document.querySelector(`.nav-menu a[href="${href}"]`);
+        if (navLink) navLink.classList.add('active');
+      }
+    }
+  });
+});
+
+// Dropdown menu data attributes
+document.querySelectorAll('[data-jenjang]').forEach(el => {
+  el.addEventListener('click', (e) => {
+    e.preventDefault();
+    const jenjang = el.dataset.jenjang;
+    document.querySelector('#materi').scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => {
+      document.querySelectorAll('.subject-tab').forEach(t => t.classList.remove('active'));
+      document.querySelector(`.subject-tab[data-tab="${jenjang}"]`)?.click();
+    }, 500);
+  });
+});
+
+/* ============================================
+   SUBJECT TABS
+   ============================================ */
+document.querySelectorAll('.subject-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.subject-tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.subject-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(`panel-${tab.dataset.tab}`).classList.add('active');
+  });
+});
+
+/* ============================================
+   COUNTER ANIMATION
+   ============================================ */
+function animateCounter(el, target, duration = 2000) {
+  const start = 0;
+  const startTime = performance.now();
+  function update(now) {
+    const progress = Math.min((now - startTime) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    const current = Math.floor(start + (target - start) * eased);
+    el.textContent = current.toLocaleString('id-ID');
+    if (progress < 1) requestAnimationFrame(update);
+    else el.textContent = target.toLocaleString('id-ID');
+  }
+  requestAnimationFrame(update);
+}
+
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const target = parseInt(entry.target.dataset.count);
+      animateCounter(entry.target, target);
+      counterObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.3 });
+
+document.querySelectorAll('[data-count]').forEach(el => counterObserver.observe(el));
+
+/* ============================================
+   REVEAL ON SCROLL
+   ============================================ */
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.card, .subject-card, .roadmap-card, .book-card, .target-card, .bank-feature, .gamifikasi-card').forEach(el => {
+  el.classList.add('reveal');
+  revealObserver.observe(el);
+});
+
+/* ============================================
+   TOAST NOTIFICATION
+   ============================================ */
+function showToast(title, msg, type = 'info') {
+  const container = document.getElementById('toastContainer');
+  const toast = document.createElement('div');
+  toast.className = `toast ${type}`;
+  const icons = { success: 'check-circle', error: 'times-circle', warning: 'exclamation-triangle', info: 'info-circle' };
+  toast.innerHTML = `
+    <i class="fas fa-${icons[type] || 'info-circle'}"></i>
+    <div class="toast-content">
+      <div class="toast-title">${sanitize(title)}</div>
+      <div class="toast-msg">${sanitize(msg)}</div>
+    </div>
+  `;
+  container.appendChild(toast);
+  setTimeout(() => {
+    toast.style.animation = 'slideInRight 0.3s reverse';
+    setTimeout(() => toast.remove(), 300);
+  }, 4000);
+}
+
+/* ============================================
+   MODAL HELPERS
+   ============================================ */
+function openModal(id) {
+  document.getElementById(id).classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(id) {
+  document.getElementById(id).classList.remove('active');
+  document.body.style.overflow = '';
+}
+function openLoginModal() { openModal('loginModal'); }
+
+// Close modal on overlay click
+document.querySelectorAll('.modal-overlay').forEach(overlay => {
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) {
+      overlay.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+  });
+});
+
+// ESC to close
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.modal-overlay.active').forEach(m => m.classList.remove('active'));
+    document.body.style.overflow = '';
+  }
+});
+
+/* ============================================
+   LOGIN HANDLER
+   ============================================ */
+function handleLogin(e) {
+  e.preventDefault();
+  const form = e.target;
+  const inputs = form.querySelectorAll('input');
+  const username = inputs[0].value;
+  const password = inputs[1].value;
+
+  if (detectSQLInjection(username) || detectSQLInjection(password)) {
+    showToast('Akses Ditolak', 'Pola input mencurigakan terdeteksi', 'error');
+    return;
+  }
+
+  // Simulasi login
+  localStorage.setItem('siap_session', JSON.stringify({
+    user: sanitize(username),
+    hash: hashPassword(password),
+    login: Date.now()
+  }));
+  startSession();
+  closeModal('loginModal');
+  showToast('Berhasil Masuk', `Selamat datang, ${sanitize(username)}!`, 'success');
+  form.reset();
+}
+
+/* ============================================
+   BANK SOAL
+   ============================================ */
+function openBankSoalModal() { openModal('bankSoalModal'); }
+
+function searchSoal() {
+  const jenjang = document.getElementById('soalJenjang').value;
+  const level = document.getElementById('soalLevel').value;
+  const mapel = document.getElementById('soalMapel').value;
+
+  // Sample soal
+  const sampleSoal = [
+    { jenjang: 'SD', mapel: 'Matematika', level: 'Mudah', q: 'Hasil dari 25 + 17 × 2 adalah...', a: '59' },
+    { jenjang: 'SD', mapel: 'IPA', level: 'Sedang', q: 'Planet terdekat dengan matahari adalah...', a: 'Merkurius' },
+    { jenjang: 'SMP', mapel: 'Matematika', level: 'Sulit', q: 'FPB dari 144 dan 240 adalah...', a: '48' },
+    { jenjang: 'SMP', mapel: 'Informatika', level: 'Olimpiade Nasional', q: 'Kompleksitas algoritma bubble sort adalah...', a: 'O(n²)' },
+    { jenjang: 'SMA', mapel: 'Fisika', level: 'Olimpiade Nasional', q: 'Benda jatuh dari 20m. Waktu jatuhnya? (g=10)', a: '2 sekon' },
+    { jenjang: 'SMA', mapel: 'Kimia', level: 'Olimpiade Internasional', q: 'Jumlah isomer dari C6H14 adalah...', a: '5' },
+    { jenjang: 'SMA', mapel: 'Biologi', level: 'Olimpiade Nasional', q: 'Jumlah kromosom manusia adalah...', a: '46 (23 pasang)' },
+    { jenjang: 'SMA', mapel: 'Astronomi', level: 'Olimpiade Internasional', q: 'Jarak Bumi-Matahari adalah... AU', a: '1 AU' }
+  ];
+
+  let filtered = sampleSoal.filter(s => {
+    if (jenjang && s.jenjang !== jenjang) return false;
+    if (level && s.level !== level) return false;
+    if (mapel && s.mapel !== mapel) return false;
+    return true;
+  });
+
+  if (filtered.length === 0) filtered = sampleSoal.slice(0, 4);
+
+  const results = document.getElementById('soalResults');
+  results.innerHTML = filtered.map((s, i) => `
+    <div class="bank-feature" style="margin-bottom: 10px;">
+      <i class="fas fa-question-circle"></i>
+      <div style="flex:1;">
+        <div class="flex-between" style="margin-bottom:6px;">
+          <h5 style="margin:0;">Soal ${i + 1}</h5>
+          <div class="flex gap-8">
+            <span class="tag tag-blue">${s.jenjang}</span>
+            <span class="tag tag-gold">${s.mapel}</span>
+            <span class="tag tag-success">${s.level}</span>
+          </div>
+        </div>
+        <p style="margin:0 0 8px; color: var(--text); font-size:0.88rem;">${sanitize(s.q)}</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-soft btn-sm" onclick="showToast('Pembahasan','Pembahasan lengkap tersedia di dashboard siswa','info')"><i class="fas fa-file-alt"></i> Pembahasan</button>
+          <button class="btn btn-soft btn-sm" onclick="showToast('Video Solusi','Video solusi tersedia di dashboard siswa','info')"><i class="fas fa-play"></i> Video</button>
+          <button class="btn btn-soft btn-sm" onclick="showToast('PDF','Download PDF tersedia untuk member','info')"><i class="fas fa-download"></i> PDF</button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ============================================
+   SUBJECT DETAIL MODAL
+   ============================================ */
+function showSubjectDetail(subject) {
+  document.getElementById('subjectModalTitle').innerHTML = `<i class="fas fa-book-open" style="color: var(--blue-bright)"></i> ${sanitize(subject)}`;
+  document.getElementById('subjectModalBody').innerHTML = `
+    <div class="bank-feature" style="margin-bottom:16px;">
+      <i class="fas fa-info-circle"></i>
+      <div>
+        <h5>Deskripsi Mata Pelajaran</h5>
+        <p>Materi ${sanitize(subject)} disusun oleh tim ahli olimpiade berpengalaman. Mengacu pada silabus resmi Puspresnas & BPTI tahun 2026.</p>
+      </div>
+    </div>
+    <h5 style="margin: 20px 0 12px;">Modul Tersedia:</h5>
+    <div class="flex-col gap-12">
+      <div class="bank-feature">
+        <i class="fas fa-circle-check" style="color: var(--success)"></i>
+        <div style="flex:1;">
+          <h5>Modul 1: Konsep Dasar</h5>
+          <p>Level Dasar • 45 menit • 12 sub-topik</p>
+        </div>
+        <button class="btn btn-soft btn-sm" onclick="showToast('Mulai Belajar','Login untuk akses materi lengkap','info')">Mulai</button>
+      </div>
+      <div class="bank-feature">
+        <i class="fas fa-circle-check" style="color: var(--success)"></i>
+        <div style="flex:1;">
+          <h5>Modul 2: Aplikasi & Latihan</h5>
+          <p>Level Menengah • 60 menit • 15 sub-topik</p>
+        </div>
+        <button class="btn btn-soft btn-sm" onclick="showToast('Mulai Belajar','Login untuk akses materi lengkap','info')">Mulai</button>
+      </div>
+      <div class="bank-feature">
+        <i class="fas fa-circle-check" style="color: var(--success)"></i>
+        <div style="flex:1;">
+          <h5>Modul 3: Soal Olimpiade</h5>
+          <p>Level Olimpiade • 90 menit • 20 soal latihan</p>
+        </div>
+        <button class="btn btn-soft btn-sm" onclick="showToast('Mulai Belajar','Login untuk akses materi lengkap','info')">Mulai</button>
+      </div>
+    </div>
+  `;
+  openModal('subjectModal');
+}
+
+/* ============================================
+   AI TUTOR (MOCKUP)
+   ============================================ */
+function sendAIMessage() {
+  const input = document.getElementById('aiInput');
+  const msg = input.value.trim();
+  if (!msg) return;
+
+  if (detectSQLInjection(msg)) {
+    showToast('Aman!', 'Pola input berbahaya terdeteksi & diblokir', 'warning');
+    input.value = '';
+    return;
+  }
+
+  const chatBox = document.getElementById('aiChatBox');
+
+  // User message
+  const userMsg = document.createElement('div');
+  userMsg.className = 'ai-message user';
+  userMsg.innerHTML = `<div class="ai-message-bubble">${sanitize(msg)}</div>`;
+  chatBox.appendChild(userMsg);
+
+  input.value = '';
+  chatBox.scrollTop = chatBox.scrollHeight;
+
+  // Bot typing
+  setTimeout(() => {
+    const botMsg = document.createElement('div');
+    botMsg.className = 'ai-message bot';
+    botMsg.innerHTML = `<div class="ai-message-bubble"><div class="spinner" style="display:inline-block; margin-right:8px;"></div>Menyusun jawaban...</div>`;
+    chatBox.appendChild(botMsg);
+    chatBox.scrollTop = chatBox.scrollHeight;
+
+    setTimeout(() => {
+      botMsg.innerHTML = `<div class="ai-message-bubble">${generateAIResponse(msg)}</div>`;
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }, 1200);
+  }, 400);
+}
+
+function setAIQuestion(q) {
+  document.getElementById('aiInput').value = q;
+  sendAIMessage();
+}
+
+function generateAIResponse(question) {
+  const q = question.toLowerCase();
+  let response = '';
+
+  if (q.includes('teori bilangan') || q.includes('number theory')) {
+    response = `📚 <strong>Teori Bilangan Dasar</strong><br><br>
+    Konsep penting yang perlu dipelajari:<br>
+    • Kelipatan persekutuan dan FPB/KPK<br>
+    • Sifat pembagian dan modulo<br>
+    • Bilangan prima dan faktorisasi<br>
+    • Kongruensi dan teorema Fermat<br><br>
+    💡 <strong>Tip Olimpiade:</strong> Untuk soal sisa pembagian, gunakan pendekatan modulo. Contoh: 7^100 mod 11 dapat diselesaikan dengan teorema Fermat kecil karena 11 adalah prima dan 7 tidak habis dibagi 11.<br><br>
+    Mau saya berikan soal latihan?`;
+  } else if (q.includes('fisika') || q.includes('mekanika')) {
+    response = `🚀 <strong>Persiapan OSN Fisika SMA</strong><br><br>
+    Roadmap belajar yang saya rekomendasikan:<br>
+    1. <strong>Mekanika</strong> (4 minggu) - Kinematika, Dinamika, Usaha-Energi<br>
+    2. <strong>Fluida & Termodinamika</strong> (3 minggu)<br>
+    3. <strong>Getaran, Gelombang & Optik</strong> (3 minggu)<br>
+    4. <strong>Listrik & Magnet</strong> (3 minggu)<br>
+    5. <strong>Soal Olimpiade</strong> (2 minggu)<br><br>
+    📖 Buku referensi: Halliday Resnick, Irodov<br><br>
+    Mau mulai dari topik mana?`;
+  } else if (q.includes('sisa pembagian') || q.includes('7^100') || q.includes('modulo')) {
+    response = `🧮 <strong>Pembahasan Soal</strong><br><br>
+    Soal: Tentukan sisa pembagian 7^100 oleh 11<br><br>
+    <strong>Solusi:</strong><br>
+    Gunakan Teorema Fermat Kecil: untuk prima p, a^(p-1) ≡ 1 (mod p) jika gcd(a,p)=1<br><br>
+    • p = 11 (prima), a = 7<br>
+    • 7^10 ≡ 1 (mod 11)<br>
+    • 7^100 = (7^10)^10 ≡ 1^10 ≡ 1 (mod 11)<br><br>
+    ✅ <strong>Jawaban: sisa = 1</strong><br><br>
+    Apakah penjelasannya cukup jelas?`;
+  } else if (q.includes('analisis kesalahan')) {
+    response = `🔍 <strong>Analisis Kesalahan</strong><br><br>
+    Untuk menganalisis kesalahan jawaban kamu, saya butuh data:<br>
+    • Soal yang dijawab salah<br>
+    • Jawaban yang kamu berikan<br>
+    • Jawaban yang benar<br><br>
+    Silakan upload screenshot atau ketik soalnya. Saya akan identifikasi:<br>
+    ❌ Jenis kesalahan (konseptual/kalkulasi/strategi)<br>
+    📝 Cara menghindari kesalahan serupa<br>
+    ✅ Pendekatan alternatif`;
+  } else if (q.includes('rekomendasi') || q.includes('materi')) {
+    response = `💡 <strong>Rekomendasi Materi Personal</strong><br><br>
+    Berdasarkan profil kamu, saya rekomendasikan:<br><br>
+    📌 <strong>Prioritas 1:</strong> Kombinatorika (level Olimpiade) - 5 modul<br>
+    📌 <strong>Prioritas 2:</strong> Teori Bilangan - 4 modul<br>
+    📌 <strong>Prioritas 3:</strong> Geometri Lanjut - 6 modul<br><br>
+    Estimasi waktu: 8 minggu untuk menyelesaikan semua.<br><br>
+    Mau saya buatkan jadwal belajar harian?`;
+  } else {
+    response = `Pertanyaan menarik! 🤔<br><br>
+    Saya bisa membantu kamu dengan:<br>
+    • Penjelasan konsep olimpiade<br>
+    • Pembahasan soal langkah demi langkah<br>
+    • Strategi mengerjakan soal<br>
+    • Rekomendasi materi belajar<br><br>
+    Coba tanyakan lebih spesifik, misalnya:<br>
+    "Jelaskan tentang kombinatorika dasar"<br>
+    "Bahas soal FPB 144 dan 240"`;
+  }
+
+  return response;
+}
+
+/* ============================================
+   SIMULASI CBT
+   ============================================ */
+const cbtQuestions = [
+  {
+    q: "Hasil dari $\\dfrac{7!}{3! \\times 4!}$ adalah...",
+    options: ["35", "70", "105", "140", "210"],
+    correct: 0,
+    pembahasan: "7!/(3!×4!) = C(7,3) = (7×6×5)/(3×2×1) = 35"
+  },
+  {
+    q: "Tentukan sisa pembagian $2^{100}$ oleh 7.",
+    options: ["1", "2", "3", "4", "5"],
+    correct: 1,
+    pembahasan: "2^3 = 8 ≡ 1 (mod 7). Maka 2^100 = 2^(3×33+1) = (2^3)^33 × 2 ≡ 1 × 2 = 2 (mod 7)"
+  },
+  {
+    q: "Sebuah segitiga memiliki sudut 50° dan 60°. Sudut ketiganya adalah...",
+    options: ["60°", "70°", "80°", "90°", "100°"],
+    correct: 1,
+    pembahasan: "Jumlah sudut segitiga = 180°. Sudut ketiga = 180° - 50° - 60° = 70°"
+  },
+  {
+    q: "Jika $f(x) = x^2 - 3x + 2$, maka $f(5) = ?$",
+    options: ["8", "10", "12", "14", "16"],
+    correct: 2,
+    pembahasan: "f(5) = 25 - 15 + 2 = 12"
+  },
+  {
+    q: "Bilangan prima antara 20 dan 30 adalah...",
+    options: ["23 dan 29", "23 dan 27", "21 dan 29", "27 dan 29", "23 dan 25"],
+    correct: 0,
+    pembahasan: "Bilangan prima 20-30: 23 dan 29 (27=3³, 25=5², 21=3×7 bukan prima)"
+  },
+  {
+    q: "Tentukan nilai $x$ yang memenuhi $\\log_2(x) + \\log_2(x-2) = 3$.",
+    options: ["2", "4", "6", "8", "Tidak ada"],
+    correct: 1,
+    pembahasan: "log₂(x(x-2)) = 3 → x²-2x = 8 → x²-2x-8 = 0 → (x-4)(x+2) = 0. x = 4 (karena x > 2)"
+  },
+  {
+    q: "Diketahui deret aritmatika: 3, 7, 11, 15, ... Jumlah 10 suku pertama adalah...",
+    options: ["200", "210", "220", "230", "240"],
+    correct: 1,
+    pembahasan: "a=3, b=4. S₁₀ = (10/2)(2×3 + 9×4) = 5 × (6+36) = 5 × 42 = 210"
+  },
+  {
+    q: "Peluang mendapatkan angka genap pada dadu bersisi 6 adalah...",
+    options: ["1/6", "1/3", "1/2", "2/3", "5/6"],
+    correct: 2,
+    pembahasan: "Angka genap: {2,4,6} = 3 dari 6. Peluang = 3/6 = 1/2"
+  },
+  {
+    q: "Jika $\\sin θ = 3/5$ dan θ tajam, maka $\\cos θ = ?$",
+    options: ["3/4", "4/5", "5/4", "3/5", "4/3"],
+    correct: 1,
+    pembahasan: "cos θ = √(1 - sin²θ) = √(1 - 9/25) = √(16/25) = 4/5"
+  },
+  {
+    q: "Tentukan banyaknya cara menyusun 5 buku berbeda dalam rak.",
+    options: ["24", "60", "120", "720", "2520"],
+    correct: 2,
+    pembahasan: "5! = 5×4×3×2×1 = 120 cara"
+  }
+];
+
+let cbtState = {
+  current: 0,
+  answers: [],
+  timeLeft: 30 * 60,
+  timerId: null,
+  started: false
+};
+
+function startCBT() {
+  cbtState.current = 0;
+  cbtState.answers = new Array(cbtQuestions.length).fill(null);
+  cbtState.timeLeft = 30 * 60;
+  cbtState.started = true;
+
+  document.getElementById('cbtOverlay').classList.add('active');
+  document.body.style.overflow = 'hidden';
+
+  renderCBT();
+
+  cbtState.timerId = setInterval(() => {
+    cbtState.timeLeft--;
+    updateCBTTimer();
+    if (cbtState.timeLeft <= 0) {
+      finishCBT();
+    }
+  }, 1000);
+}
+
+function exitCBT() {
+  if (confirm('Yakin keluar? Progress simulasi akan hilang.')) {
+    clearInterval(cbtState.timerId);
+    document.getElementById('cbtOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+}
+
+function updateCBTTimer() {
+  const m = Math.floor(cbtState.timeLeft / 60);
+  const s = cbtState.timeLeft % 60;
+  const timer = document.getElementById('cbtTimer');
+  timer.innerHTML = `<i class="fas fa-clock"></i> ${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  timer.classList.remove('warning', 'danger');
+  if (cbtState.timeLeft < 300) timer.classList.add('warning');
+  if (cbtState.timeLeft < 60) timer.classList.add('danger');
+}
+
+function renderCBT() {
+  const q = cbtQuestions[cbtState.current];
+  const body = document.getElementById('cbtBody');
+  const progressDots = cbtQuestions.map((_, i) => {
+    let cls = 'cbt-progress-dot';
+    if (cbtState.answers[i] !== null && cbtState.answers[i] !== undefined) cls += ' answered';
+    if (i === cbtState.current) cls += ' current';
+    return `<div class="${cls}" onclick="gotoCBTQuestion(${i})">${i+1}</div>`;
+  }).join('');
+
+  body.innerHTML = `
+    <div class="cbt-container">
+      <div class="cbt-progress">${progressDots}</div>
+      <div class="cbt-question-num">Soal ${cbtState.current + 1} dari ${cbtQuestions.length}</div>
+      <div class="cbt-question-text">${q.q}</div>
+      <div class="cbt-options">
+        ${q.options.map((opt, i) => `
+          <div class="cbt-option ${cbtState.answers[cbtState.current] === i ? 'selected' : ''}" onclick="selectCBTAnswer(${i})">
+            <div class="cbt-option-letter">${String.fromCharCode(65+i)}</div>
+            <div>${opt}</div>
+          </div>
+        `).join('')}
+      </div>
+      <div class="cbt-nav">
+        <button class="btn btn-ghost" onclick="prevCBT()" ${cbtState.current === 0 ? 'disabled' : ''}>
+          <i class="fas fa-arrow-left"></i> Sebelumnya
+        </button>
+        ${cbtState.current === cbtQuestions.length - 1 ? 
+          `<button class="btn btn-gold" onclick="finishCBT()"><i class="fas fa-flag-checkered"></i> Selesai & Kumpulkan</button>` :
+          `<button class="btn btn-primary" onclick="nextCBT()">Selanjutnya <i class="fas fa-arrow-right"></i></button>`
+        }
+      </div>
+    </div>
+  `;
+}
+
+function selectCBTAnswer(idx) {
+  cbtState.answers[cbtState.current] = idx;
+  renderCBT();
+}
+
+function nextCBT() {
+  if (cbtState.current < cbtQuestions.length - 1) {
+    cbtState.current++;
+    renderCBT();
+  }
+}
+
+function prevCBT() {
+  if (cbtState.current > 0) {
+    cbtState.current--;
+    renderCBT();
+  }
+}
+
+function gotoCBTQuestion(idx) {
+  cbtState.current = idx;
+  renderCBT();
+}
+
+function finishCBT() {
+  clearInterval(cbtState.timerId);
+
+  let correct = 0;
+  cbtQuestions.forEach((q, i) => {
+    if (cbtState.answers[i] === q.correct) correct++;
+  });
+
+  const score = Math.round((correct / cbtQuestions.length) * 100);
+  const wrong = cbtQuestions.length - correct;
+  const empty = cbtState.answers.filter(a => a === null).length;
+
+  let medal = '🥉';
+  let level = 'Dasar';
+  if (score >= 95) { medal = '👑'; level = 'Kandidat Pelatnas'; }
+  else if (score >= 92) { medal = '🥇'; level = 'Kandidat Nasional'; }
+  else if (score >= 85) { medal = '🥈'; level = 'Kompetitif'; }
+  else if (score >= 70) { medal = '🥉'; level = 'Berkembang'; }
+
+  document.getElementById('cbtBody').innerHTML = `
+    <div class="cbt-container">
+      <div class="cbt-result">
+        <div style="font-size: 4rem; margin-bottom: 16px;">${medal}</div>
+        <h3>Simulasi Selesai!</h3>
+        <div class="cbt-result-score">${score}</div>
+        <p style="font-size:1.1rem; color: var(--text-soft);">Level: <strong>${level}</strong></p>
+        <div class="cbt-result-stats">
+          <div class="cbt-result-stat">
+            <h4 style="color: var(--success)">${correct}</h4>
+            <p>Benar</p>
+          </div>
+          <div class="cbt-result-stat">
+            <h4 style="color: var(--danger)">${wrong - empty}</h4>
+            <p>Salah</p>
+          </div>
+          <div class="cbt-result-stat">
+            <h4 style="color: var(--text-muted)">${empty}</h4>
+            <p>Kosong</p>
+          </div>
+        </div>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+          <button class="btn btn-primary" onclick="downloadCertificate(${score}, '${level}')"><i class="fas fa-certificate"></i> Unduh Sertifikat</button>
+          <button class="btn btn-ghost" onclick="reviewCBT()"><i class="fas fa-eye"></i> Review Jawaban</button>
+          <button class="btn btn-ghost" onclick="closeCBT()"><i class="fas fa-times"></i> Tutup</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function reviewCBT() {
+  const body = document.getElementById('cbtBody');
+  body.innerHTML = `
+    <div class="cbt-container">
+      <h3 style="margin-bottom: 24px;">Review Jawaban & Pembahasan</h3>
+      ${cbtQuestions.map((q, i) => {
+        const userAns = cbtState.answers[i];
+        const isCorrect = userAns === q.correct;
+        return `
+          <div class="simulasi-question" style="margin-bottom: 20px; border-left: 4px solid ${isCorrect ? 'var(--success)' : 'var(--danger)'};">
+            <p><strong>Soal ${i+1}.</strong> ${q.q}</p>
+            <div style="margin: 12px 0;">
+              ${q.options.map((opt, j) => `
+                <div style="padding: 8px 12px; margin: 4px 0; border-radius: 8px; font-size: 0.88rem;
+                  ${j === q.correct ? 'background: rgba(0,200,150,0.12); color: var(--success); font-weight:600;' : ''}
+                  ${j === userAns && j !== q.correct ? 'background: rgba(255,59,92,0.12); color: var(--danger);' : ''}">
+                  ${String.fromCharCode(65+j)}. ${opt}
+                  ${j === q.correct ? ' ✓' : ''}
+                  ${j === userAns && j !== q.correct ? ' ✗' : ''}
+                </div>
+              `).join('')}
+            </div>
+            <div style="padding: 12px; background: var(--blue-soft); border-radius: 8px; font-size: 0.85rem; color: var(--blue-bright);">
+              <strong>Pembahasan:</strong> ${q.pembahasan}
+            </div>
+          </div>
+        `;
+      }).join('')}
+      <button class="btn btn-primary" onclick="closeCBT()" style="margin-top: 20px;"><i class="fas fa-times"></i> Tutup</button>
+    </div>
+  `;
+}
+
+function closeCBT() {
+  document.getElementById('cbtOverlay').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function downloadCertificate(score, level) {
+  showToast('Sertifikat', `Sertifikat digital dengan skor ${score} (${level}) siap diunduh`, 'success');
+}
+
+/* ============================================
+   SUPER ADMIN (RAHASIA)
+   ============================================ */
+let logoClickCount = 0;
+let logoClickTimer = null;
+const ADMIN_PASSWORD_HASH = hashPassword('880088');
+
+document.getElementById('logoBtn').addEventListener('click', () => {
+  logoClickCount++;
+  clearTimeout(logoClickTimer);
+  logoClickTimer = setTimeout(() => { logoClickCount = 0; }, 2000);
+
+  if (logoClickCount >= 7) {
+    logoClickCount = 0;
+    openModal('adminLoginModal');
+  }
+});
+
+function handleAdminLogin(e) {
+  e.preventDefault();
+  const password = document.getElementById('adminPassword').value;
+  if (hashPassword(password) === ADMIN_PASSWORD_HASH) {
+    closeModal('adminLoginModal');
+    showToast('Akses Diberikan', 'Selamat datang, Super Admin!', 'success');
+    openAdminPanel();
+    localStorage.setItem('siap_admin_session', Date.now());
+  } else {
+    showToast('Akses Ditolak', 'Password salah. Coba lagi.', 'error');
+  }
+}
+
+let currentAdminTab = 'materi';
+
+function openAdminPanel() {
+  updateAdminStats();
+  renderAdminTable();
+  openModal('adminPanelModal');
+}
+
+function updateAdminStats() {
+  document.getElementById('adminStatMateri').textContent = DB.get('materi').length;
+  document.getElementById('adminStatSoal').textContent = DB.get('soal').length;
+  document.getElementById('adminStatBuku').textContent = DB.get('buku').length;
+  document.getElementById('adminStatSiswa').textContent = DB.get('siswa').length;
+}
+
+document.querySelectorAll('.admin-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    currentAdminTab = tab.dataset.adminTab;
+    renderAdminTable();
+  });
+});
+
+const adminSchema = {
+  materi: {
+    columns: ['Jenjang', 'Mapel', 'Judul', 'Level', 'Durasi', 'Aksi'],
+    fields: [
+      { name: 'jenjang', label: 'Jenjang', type: 'select', options: ['SD','SMP','SMA'] },
+      { name: 'mapel', label: 'Mata Pelajaran', type: 'text' },
+      { name: 'judul', label: 'Judul Materi', type: 'text' },
+      { name: 'level', label: 'Level', type: 'select', options: ['Dasar','Menengah','Mahir','Olimpiade'] },
+      { name: 'durasi', label: 'Durasi', type: 'text' }
+    ]
+  },
+  soal: {
+    columns: ['Jenjang', 'Mapel', 'Level', 'Pertanyaan', 'Jawaban', 'Aksi'],
+    fields: [
+      { name: 'jenjang', label: 'Jenjang', type: 'select', options: ['SD','SMP','SMA'] },
+      { name: 'mapel', label: 'Mata Pelajaran', type: 'text' },
+      { name: 'level', label: 'Level', type: 'select', options: ['Mudah','Sedang','Sulit','Olimpiade Nasional','Olimpiade Internasional'] },
+      { name: 'pertanyaan', label: 'Pertanyaan', type: 'textarea' },
+      { name: 'jawaban', label: 'Jawaban', type: 'text' }
+    ]
+  },
+  buku: {
+    columns: ['Jenjang', 'Judul', 'Penulis', 'Kategori', 'Aksi'],
+    fields: [
+      { name: 'jenjang', label: 'Jenjang', type: 'select', options: ['SD','SMP','SMA'] },
+      { name: 'judul', label: 'Judul Buku', type: 'text' },
+      { name: 'penulis', label: 'Penulis', type: 'text' },
+      { name: 'kategori', label: 'Kategori', type: 'text' }
+    ]
+  },
+  guru: {
+    columns: ['Nama', 'Mapel', 'Pengalaman', 'Jumlah Siswa', 'Aksi'],
+    fields: [
+      { name: 'nama', label: 'Nama Lengkap', type: 'text' },
+      { name: 'mapel', label: 'Mata Pelajaran', type: 'text' },
+      { name: 'pengalaman', label: 'Pengalaman', type: 'text' },
+      { name: 'siswa', label: 'Jumlah Siswa', type: 'number' }
+    ]
+  },
+  siswa: {
+    columns: ['Nama', 'Jenjang', 'Sekolah', 'XP', 'Rank', 'Aksi'],
+    fields: [
+      { name: 'nama', label: 'Nama Siswa', type: 'text' },
+      { name: 'jenjang', label: 'Jenjang', type: 'select', options: ['SD','SMP','SMA'] },
+      { name: 'sekolah', label: 'Sekolah', type: 'text' },
+      { name: 'xp', label: 'XP Points', type: 'number' },
+      { name: 'rank', label: 'Ranking', type: 'number' }
+    ]
+  },
+  jadwal: {
+    columns: ['Event', 'Tanggal', 'Jenjang', 'Aksi'],
+    fields: [
+      { name: 'event', label: 'Nama Event', type: 'text' },
+      { name: 'tanggal', label: 'Tanggal', type: 'date' },
+      { name: 'jenjang', label: 'Jenjang', type: 'select', options: ['SD','SMP','SMA'] }
+    ]
+  },
+  artikel: {
+    columns: ['Judul', 'Penulis', 'Kategori', 'Tanggal', 'Aksi'],
+    fields: [
+      { name: 'judul', label: 'Judul Artikel', type: 'text' },
+      { name: 'penulis', label: 'Penulis', type: 'text' },
+      { name: 'kategori', label: 'Kategori', type: 'text' },
+      { name: 'tanggal', label: 'Tanggal', type: 'date' }
+    ]
+  },
+  banner: {
+    columns: ['Judul', 'URL', 'Status', 'Aksi'],
+    fields: [
+      { name: 'judul', label: 'Judul Banner', type: 'text' },
+      { name: 'url', label: 'URL', type: 'text' },
+      { name: 'status', label: 'Status', type: 'select', options: ['Aktif','Nonaktif'] }
+    ]
+  }
+};
+
+function renderAdminTable() {
+  const schema = adminSchema[currentAdminTab];
+  const data = DB.get(currentAdminTab);
+  const search = document.getElementById('adminSearch').value.toLowerCase();
+
+  const filtered = data.filter(item =>
+    Object.values(item).some(v => String(v).toLowerCase().includes(search))
+  );
+
+  document.getElementById('adminTableHead').innerHTML = schema.columns.map(c => `<th>${c}</th>`).join('');
+
+  if (filtered.length === 0) {
+    document.getElementById('adminTableBody').innerHTML = `<tr><td colspan="${schema.columns.length}" style="text-align:center; padding:40px;">Tidak ada data</td></tr>`;
+    return;
+  }
+
+  document.getElementById('adminTableBody').innerHTML = filtered.map(item => {
+    const cells = schema.fields.map(f => {
+      let val = item[f.name] || '-';
+      if (f.type === 'textarea' && val.length > 50) val = val.substring(0,50) + '...';
+      return `<td>${sanitize(String(val))}</td>`;
+    });
+    cells.push(`
+      <td>
+        <div class="actions">
+          <button class="action-btn" onclick="editItem(${item.id})" title="Edit"><i class="fas fa-edit"></i></button>
+          <button class="action-btn danger" onclick="deleteItem(${item.id})" title="Hapus"><i class="fas fa-trash"></i></button>
+        </div>
+      </td>
+    `);
+    return `<tr>${cells.join('')}</tr>`;
+  }).join('');
+}
+
+let editingId = null;
+
+function openCreateModal() {
+  editingId = null;
+  const schema = adminSchema[currentAdminTab];
+  document.getElementById('crudModalTitle').innerHTML = `<i class="fas fa-plus" style="color: var(--success)"></i> Tambah ${currentAdminTab.charAt(0).toUpperCase() + currentAdminTab.slice(1)}`;
+
+  document.getElementById('crudFormFields').innerHTML = schema.fields.map(f => {
+    if (f.type === 'select') {
+      return `
+        <div class="form-group">
+          <label class="form-label">${f.label} <span class="req">*</span></label>
+          <select class="form-select" name="${f.name}" required>
+            ${f.options.map(o => `<option value="${o}">${o}</option>`).join('')}
+          </select>
+        </div>
+      `;
+    } else if (f.type === 'textarea') {
+      return `
+        <div class="form-group">
+          <label class="form-label">${f.label} <span class="req">*</span></label>
+          <textarea class="form-textarea" name="${f.name}" required></textarea>
+        </div>
+      `;
+    } else {
+      return `
+        <div class="form-group">
+          <label class="form-label">${f.label} <span class="req">*</span></label>
+          <input type="${f.type}" class="form-input" name="${f.name}" required>
+        </div>
+      `;
+    }
+  }).join('');
+
+  openModal('crudModal');
+}
+
+function editItem(id) {
+  editingId = id;
+  const schema = adminSchema[currentAdminTab];
+  const data = DB.get(currentAdminTab);
+  const item = data.find(d => d.id === id);
+  if (!item) return;
+
+  document.getElementById('crudModalTitle').innerHTML = `<i class="fas fa-edit" style="color: var(--blue-bright)"></i> Edit ${currentAdminTab.charAt(0).toUpperCase() + currentAdminTab.slice(1)}`;
+
+  document.getElementById('crudFormFields').innerHTML = schema.fields.map(f => {
+    const val = item[f.name] || '';
+    if (f.type === 'select') {
+      return `
+        <div class="form-group">
+          <label class="form-label">${f.label} <span class="req">*</span></label>
+          <select class="form-select" name="${f.name}" required>
+            ${f.options.map(o => `<option value="${o}" ${val === o ? 'selected' : ''}>${o}</option>`).join('')}
+          </select>
+        </div>
+      `;
+    } else if (f.type === 'textarea') {
+      return `
+        <div class="form-group">
+          <label class="form-label">${f.label} <span class="req">*</span></label>
+          <textarea class="form-textarea" name="${f.name}" required>${sanitize(val)}</textarea>
+        </div>
+      `;
+    } else {
+      return `
+        <div class="form-group">
+          <label class="form-label">${f.label} <span class="req">*</span></label>
+          <input type="${f.type}" class="form-input" name="${f.name}" value="${sanitize(val)}" required>
+        </div>
+      `;
+    }
+  }).join('');
+
+  openModal('crudModal');
+}
+
+function handleCRUDSubmit(e) {
+  e.preventDefault();
+  const formData = new FormData(e.target);
+  const newData = {};
+  for (let [key, value] of formData.entries()) {
+    if (detectSQLInjection(value)) {
+      showToast('Aman!', 'Input mencurigakan diblokir', 'error');
+      return;
+    }
+    newData[key] = sanitize(value);
+  }
+
+  const data = DB.get(currentAdminTab);
+  if (editingId) {
+    const idx = data.findIndex(d => d.id === editingId);
+    if (idx !== -1) {
+      data[idx] = { ...data[idx], ...newData };
+      showToast('Berhasil', 'Data berhasil diperbarui', 'success');
+    }
+  } else {
+    newData.id = Date.now();
+    data.push(newData);
+    showToast('Berhasil', 'Data baru berhasil ditambahkan', 'success');
+  }
+
+  DB.set(currentAdminTab, data);
+  closeModal('crudModal');
+  updateAdminStats();
+  renderAdminTable();
+}
+
+function deleteItem(id) {
+  if (!confirm('Yakin hapus data ini?')) return;
+  let data = DB.get(currentAdminTab);
+  data = data.filter(d => d.id !== id);
+  DB.set(currentAdminTab, data);
+  showToast('Terhapus', 'Data berhasil dihapus', 'success');
+  updateAdminStats();
+  renderAdminTable();
+}
+
+function exportData() {
+  const data = DB.get(currentAdminTab);
+  const json = JSON.stringify(data, null, 2);
+  const blob = new Blob([json], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `siap-olimpiade-${currentAdminTab}-${Date.now()}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast('Export Berhasil', `${currentAdminTab} diekspor ke JSON`, 'success');
+}
+
+function importExcel() {
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = '.json,.csv';
+  input.onchange = (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      try {
+        const imported = JSON.parse(ev.target.result);
+        if (Array.isArray(imported)) {
+          const existing = DB.get(currentAdminTab);
+          imported.forEach(item => {
+            if (!item.id) item.id = Date.now() + Math.random();
+            existing.push(item);
+          });
+          DB.set(currentAdminTab, existing);
+          updateAdminStats();
+          renderAdminTable();
+          showToast('Import Berhasil', `${imported.length} data diimpor`, 'success');
+        }
+      } catch (err) {
+        showToast('Import Gagal', 'Format file tidak valid', 'error');
+      }
+    };
+    reader.readAsText(file);
+  };
+  input.click();
+}
+
+/* ============================================
+   INITIALIZATION
+   ============================================ */
+document.addEventListener('DOMContentLoaded', () => {
+  initDatabase();
+
+  // Performance: lazy load images if any
+  if ('IntersectionObserver' in window) {
+    const lazyImages = document.querySelectorAll('img[data-src]');
+    const imgObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const img = entry.target;
+          img.src = img.dataset.src;
+          img.removeAttribute('data-src');
+          imgObserver.unobserve(img);
+        }
+      });
+    });
+    lazyImages.forEach(img => imgObserver.observe(img));
+  }
+
+  // Service Worker for offline (basic)
+  if ('serviceWorker' in navigator) {
+    // PWA ready - SW can be added in production
+  }
+
+  console.log('%c🚀 SIAP OLIMPIADE 2026', 'font-size:24px; font-weight:bold; background:linear-gradient(135deg,#0a1f44,#0066ff); color:#f5b400; padding:8px 16px; border-radius:8px;');
+  console.log('%cPlatform Persiapan Olimpiade SD, SMP, SMA Terlengkap di Indonesia', 'font-size:12px; color:#0066ff;');
+  console.log('%c⚠️ Mode Demo - Data tersimpan di LocalStorage browser', 'font-size:11px; color:#ff9500;');
+});
+</script>
+
+</body>
+</html>
